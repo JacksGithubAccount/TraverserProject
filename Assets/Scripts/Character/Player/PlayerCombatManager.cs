@@ -508,7 +508,7 @@ namespace TraverserProject
 
         public void SuccessfullyUseQuickSlotItem()
         {
-            if(player.playerInventoryManager.menuSelectedQuickSlotItem != null)
+            if (player.playerInventoryManager.menuSelectedQuickSlotItem != null)
             {
                 player.playerInventoryManager.menuSelectedQuickSlotItem.SuccessfullyUseItem(player);
                 player.playerInventoryManager.menuSelectedQuickSlotItem = null;
@@ -525,6 +525,20 @@ namespace TraverserProject
             player.playerNetworkManager.SetCharacterActionHand(false);
             player.playerNetworkManager.currentWeaponBeingUsed.Value = selectedWeapon.itemID;
             return selectedWeapon;
+        }
+
+        public void SendAllFriendlyPhantomsHome()
+        {
+            for (int i = 0; i < followers.Count; i++)
+            {
+                if (followers[i] == null)
+                    continue;
+
+                PlayerUIManager.Singleton.playerUIPopUpManager.SendTemporaryPopUp("Friendly Phantom " + followers[i].characterName + " Returned Home");
+
+                if (IsServer)
+                    followers[i].GetComponent<NetworkObject>().Despawn();
+            }
         }
 
     }

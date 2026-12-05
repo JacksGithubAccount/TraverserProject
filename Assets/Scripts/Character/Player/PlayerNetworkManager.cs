@@ -95,6 +95,7 @@ namespace TraverserProject
                 //if like elden ring, disable all boss fight
                 WorldAIManager.Singleton.DisableAllBossFights();
                 //also kick all players from world
+                player.playerCombatManager.SendAllFriendlyPhantomsHome();
 
                 poisonBuildUp.Value = 0;
                 bleedBuildUp.Value = 0;

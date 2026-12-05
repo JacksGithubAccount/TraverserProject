@@ -714,5 +714,19 @@ namespace TraverserProject
                 parriedCharacter.characterAnimatorManager.PlayTargetActionAnimationInstantly("Parried_01", true);
             }
         }
+
+        [ServerRpc]
+        public void TeleportCharacterServerRpc(float xPosition, float yPosition, float zPosition)
+        {
+            if (IsServer)
+                TeleportCharacterClientRpc(xPosition, yPosition, zPosition);
+        }
+        [ClientRpc]
+        public void TeleportCharacterClientRpc(float xPosition, float yPosition, float zPosition)
+        {
+            character.characterController.enabled = false;
+            character.transform.position = new Vector3(xPosition, yPosition, zPosition);
+            character.characterController.enabled = true;
+        }
     }
 }

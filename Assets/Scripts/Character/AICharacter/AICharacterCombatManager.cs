@@ -40,6 +40,7 @@ namespace TraverserProject
 
         [Header("Follow Target")]
         public CharacterManager followTarget;
+        public WorldLocationSceneSet[] allowedAreas;
 
         [Header("Detection")]
         [SerializeField] float detectionRadius = 15;
@@ -618,6 +619,12 @@ namespace TraverserProject
         public virtual void DrawProjectile()
         {
 
+        }
+
+        public void SendFollowerHome()
+        {
+            if (IsServer)
+                aiCharacter.GetComponent<NetworkObject>().Despawn();
         }
     }
 }

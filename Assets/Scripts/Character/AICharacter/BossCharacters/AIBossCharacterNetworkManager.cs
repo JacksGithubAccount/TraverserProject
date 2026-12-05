@@ -14,6 +14,22 @@ namespace TraverserProject
             aiBossCharacter = GetComponent<AIBossCharacterManager>();
         }
 
+        public override void OnIsDeadChanged(bool oldStatus, bool newStatus)
+        {
+            base.OnIsDeadChanged(oldStatus, newStatus);
+
+            if (aiBossCharacter.isDead.Value)
+            {
+                for (int i = 0; i < WorldGameSessionManager.Singleton.players.Count; i++)
+                {
+                    if (WorldGameSessionManager.Singleton.players[i] == null)
+                        continue;
+
+                    WorldGameSessionManager.Singleton.players[i].playerCombatManager.SendAllFriendlyPhantomsHome();
+                }
+            }
+        }
+
 
         public override void CheckHealth(int oldValue, int newValue)
         {

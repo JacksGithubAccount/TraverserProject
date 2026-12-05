@@ -109,6 +109,33 @@ namespace TraverserProject
 
         }
 
+        public bool IsMySummonerTooFarAway(AICharacterManager aiCharacter, float maxDistance)
+        {
+            float currentDistanceFromSummoner = Vector3.Distance(aiCharacter.transform.position, aiCharacter.aiCharacterCombatManager.followTarget.transform.position);
+
+            if (aiCharacter.aiCharacterCombatManager.followTarget.characterLocomotionManager.isGrounded)
+                return false;
+
+            if (currentDistanceFromSummoner <= maxDistance)
+                return false;
+
+            aiCharacter.aiCharacterCombatManager.SetTarget(null);
+
+            Vector3 randomTeleportDestination = aiCharacter.aiCharacterCombatManager.followTarget.transform.position;
+            NavMeshHit navMeshHit;
+
+            float randomXRange = (Random.Range(0f, 2f) - 1f) * 2f;
+            float randomZRange = (Random.Range(0f, 2f) - 1f) * 2f;
+            randomTeleportDestination += new Vector3(randomXRange, 0, randomZRange);
+
+            if (NavMesh.SamplePosition(randomTeleportDestination, out navMeshHit, 2.0f, NavMesh.AllAreas))
+            {
+                aiCharacter.aiCharacterNetworkManager.TeleportCharacterServerRpc(navMeshHit.position.x, navMeshHit.position.y, navMeshHit.position.z);
+            }
+
+            return true;
+        }
+
         public void MoveToBossFight(AICharacterManager aiCharacter, FogWallInteractable fogwall)
         {
             aiCharacter.navMeshAgent.enabled = true;

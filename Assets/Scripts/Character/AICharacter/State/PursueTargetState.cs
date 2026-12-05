@@ -9,6 +9,9 @@ namespace TraverserProject
         [Header("Pursuit Mode")]
         [SerializeField] PursuitMode pursuitMode;
 
+        [Header("Follower Options")]
+        [SerializeField] float maxDistanceFromFollower = 20;
+
         public override AIState Tick(AICharacterManager aiCharacter)
         {
             if (aiCharacter.isPerformingAction)
@@ -60,6 +63,11 @@ namespace TraverserProject
                     break;
                 default:
                     break;
+            }
+
+            if (aiCharacter.aiCharacterCombatManager.followTarget != null && IsMySummonerTooFarAway(aiCharacter, maxDistanceFromFollower))
+            {
+                return this;
             }
 
             //pursue the target

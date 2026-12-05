@@ -81,6 +81,7 @@ namespace TraverserProject
             }
 
             spawner.aiCharacter.aiCharacterCombatManager.followTarget = summoningPlayer;
+            summoningPlayer.characterCombatManager.AddFollowerToList(spawner.aiCharacter);
         }
 
         [ServerRpc]
@@ -94,7 +95,7 @@ namespace TraverserProject
 
         }
         [ClientRpc]
-		private void TouchSummoningSignClientRpc(ulong playerNetworkObjectID)
+        private void TouchSummoningSignClientRpc(ulong playerNetworkObjectID)
         {
             if (waitThenSpawnPhantomCoroutine != null)
                 StopCoroutine(waitThenSpawnPhantomCoroutine);

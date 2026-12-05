@@ -32,6 +32,9 @@ namespace TraverserProject
             {
                 aiCharacter.aiCharacterInventoryManager.DropItem();
                 aiCharacter.aiCharacterCombatManager.AwardRunesOnDeath(PlayerUIManager.Singleton.localPlayer);
+
+                if (aiCharacter.aiCharacterCombatManager.followTarget != null)
+                    aiCharacter.aiCharacterCombatManager.followTarget.characterCombatManager.RemoveFollowerFromList(aiCharacter);
             }
         }
 

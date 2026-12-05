@@ -46,6 +46,9 @@ namespace TraverserProject
         [SerializeField] float criticalAttackDistanceCheck = 0.7f;
         public int pendingCriticalDamage;
 
+        [Header("Followers")]
+        public List<AICharacterManager> followers = new List<AICharacterManager>();
+
         [Header("Characters Targeting Me")]
         public List<CharacterManager> charactersTargetingMe = new List<CharacterManager>();
 
@@ -400,6 +403,37 @@ namespace TraverserProject
             {
                 if (stealthObjectsCurrentlyStandingIn[i] == null)
                     stealthObjectsCurrentlyStandingIn.RemoveAt(i);
+            }
+        }
+
+        public void AddFollowerToList(AICharacterManager follower)
+        {
+            if (followers.Contains(follower))
+                return;
+
+            if (follower == character)
+                return;
+
+            followers.Add(follower);
+
+            for (int i = 0; i < followers.Count; i++)
+            {
+                if (followers[i] == null)
+                    followers.RemoveAt(i);
+            }
+        }
+
+        public void RemoveFollowerFromList(AICharacterManager follower)
+        {
+            if (!followers.Contains(follower))
+                return;
+
+            followers.Remove(follower);
+
+            for (int i = 0; i < followers.Count; i++)
+            {
+                if (followers[i] == null)
+                    followers.RemoveAt(i);
             }
         }
     }
