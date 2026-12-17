@@ -27,24 +27,20 @@ namespace TraverserProject
         [Header("Camera Values")]
         private Vector3 cameraVelocity;
         private Vector3 cameraObjectPosition;
-        [SerializeField] float leftAndRightLookAngle;
-        [SerializeField] float upAndDownLookAngle;
+        public float leftAndRightLookAngle;
+        public float upAndDownLookAngle;
         private float cameraZPosition;
         private float targetCameraZPosition;
 
         [Header("Lock On")]
         [SerializeField] float lockOnRadius = 20;
-        [SerializeField] float minimumViewableAngle = -50;
-        [SerializeField] float maximumViewableAngle = 50;
-        [SerializeField] float lockOnTargetFollowSpeed = 1;
-        [SerializeField] float setCameraHeightSpeed = 1;
-        [SerializeField] float unlockedCameraHeight = 1.65f;
-        [SerializeField] float lockedCameraHeight = 2.0f;
-        private Coroutine camerLockOnHeightCoroutine;
-        private List<CharacterManager> availableTargets = new List<CharacterManager>();
-        public CharacterManager nearestLockOnTarget;
-        public CharacterManager leftLockOnTarget;
-        public CharacterManager rightLockOnTarget;
+        [SerializeField] float lockOnMainRotationSpeed = 0.2f;
+        [SerializeField] float lockOnTargetPivotRotationSpeed = 0.2f;
+        [SerializeField] float lockOnViewTiltAmount = 1; //tilting the camera towards lock on targets above or below
+        [SerializeField] float lockOnPositionSmoothTime = 0.08f; //blending lock on position so camera does not snap
+        [HideInInspector] public Vector3 smoothedLockOnPosition;
+        [HideInInspector] public Vector3 lockOnPositionVelocity;
+
 
         [Header("Ranged Aim")]
         public Vector3 aimDirection;
@@ -182,22 +178,30 @@ namespace TraverserProject
 
         private void HandleStandardRotations()
         {
+
             if (player.playerNetworkManager.isLockedOn.Value)
             {
-                //rotates gameObject
-                Vector3 rotationDirection = player.playerCombatManager.currentTarget.characterCombatManager.lockOnTransform.position - transform.position;
-                rotationDirection.Normalize();
-                rotationDirection.y = 0;
+                if (player.playerCombatManager.currentTarget == null && player.playerNetworkManager.isLockedOn.Value)
+                    player.playerCombatManager.SetTarget(null);
 
-                Quaternion targetRotation = Quaternion.LookRotation(rotationDirection);
-                transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, lockOnTargetFollowSpeed);
+                //tracks position of lock on target
+                Vector3 targetPosition = player.playerCombatManager.currentTarget.characterCombatManager.lockOnTransform.position;
+                smoothedLockOnPosition = Vector3.SmoothDamp(smoothedLockOnPosition, targetPosition, ref lockOnPositionVelocity, lockOnPositionSmoothTime);
 
-                //rotates pivot object
-                rotationDirection = player.playerCombatManager.currentTarget.characterCombatManager.lockOnTransform.position - cameraPivotTransform.position;
-                rotationDirection.Normalize();
+                //main gameobject rotation
+                Vector3 mainRotationDirection = smoothedLockOnPosition - transform.position;
+                mainRotationDirection.y = 0;
+                mainRotationDirection.Normalize();
+                Quaternion mainTargetRotation = Quaternion.LookRotation(mainRotationDirection);
+                transform.rotation = Quaternion.Slerp(transform.rotation, mainTargetRotation, lockOnMainRotationSpeed);
 
-                targetRotation = Quaternion.LookRotation(rotationDirection);
-                cameraPivotTransform.transform.rotation = Quaternion.Slerp(cameraPivotTransform.rotation, targetRotation, lockOnTargetFollowSpeed);
+                //pivot gameobject rotation
+                Vector3 pivotStartPosition = cameraPivotTransform.position;
+                pivotStartPosition.y += lockOnViewTiltAmount;
+                Vector3 pivotRotationDirection = smoothedLockOnPosition - pivotStartPosition;
+                pivotRotationDirection.Normalize();
+                Quaternion pivotTargetRotation = Quaternion.LookRotation(pivotRotationDirection);
+                cameraPivotTransform.rotation = Quaternion.Slerp(cameraPivotTransform.rotation, pivotTargetRotation, lockOnTargetPivotRotationSpeed);
 
                 //saves rotation to look angles so unlock doesnt snap too far away
                 leftAndRightLookAngle = transform.eulerAngles.y;
@@ -253,11 +257,26 @@ namespace TraverserProject
             }
         }
 
-        public void HandleLocatingLockOnTargets()
+        public bool TargetIsObstructed(CharacterManager target)
         {
-            float shortestDistance = Mathf.Infinity;
-            float shortestDistanceOfRightTarget = Mathf.Infinity;
-            float shortestDistanceOfleftTarget = -Mathf.Infinity;
+            if (target == null)
+                return false;
+
+            RaycastHit hit;
+
+            if (Physics.Linecast(player.playerCombatManager.lockOnTransform.position, target.characterCombatManager.lockOnTransform.position, out hit, WorldUtilityManager.Singleton.GetEnviroLayers()))
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+
+        public List<CharacterManager> HandleLocatingLockOnTargets()
+        {
+            List<CharacterManager> availableTargets = new List<CharacterManager>();
 
             Collider[] colliders = Physics.OverlapSphere(player.transform.position, lockOnRadius, WorldUtilityManager.Singleton.GetCharacterLayers());
 
@@ -266,86 +285,103 @@ namespace TraverserProject
                 CharacterManager lockOnTarget = colliders[i].GetComponent<CharacterManager>();
 
                 if (lockOnTarget != null)
-                {
-                    Vector3 lockOnTargetsDirection = lockOnTarget.transform.position - player.transform.position;
+                    continue;
 
-                    float distanceFromTarget = Vector3.Distance(player.transform.position, lockOnTarget.transform.position);
-                    float viewableAngle = Vector3.Angle(lockOnTargetsDirection, cameraObject.transform.forward);
+                if (lockOnTarget.isDead.Value)
+                    continue;
 
-                    if (lockOnTarget.isDead.Value)
-                        continue;
+                //if target is us, check next potential target
+                if (lockOnTarget.transform.root == player.transform.root)
+                    continue;
 
-                    if (lockOnTarget.transform.root == player.transform.root)
-                        continue;
+                if (!player.playerCombatManager.CanITargetThisTarget(lockOnTarget))
+                    continue;
 
-                    if (availableTargets.Contains(lockOnTarget))
-                        continue;
+                //is target on your screen
+                Vector3 viewPortPoint = cameraObject.WorldToViewportPoint(lockOnTarget.transform.position);
+                bool targetIsVisibleToCamera = viewPortPoint.x >= 0 && viewPortPoint.x <= 1 && viewPortPoint.y >= 0 && viewPortPoint.y <= 1 && viewPortPoint.z > 0;
 
+                if (!targetIsVisibleToCamera)
+                    continue;
 
+                if (TargetIsObstructed(lockOnTarget))
+                    continue;
 
-                    if (viewableAngle > minimumViewableAngle && viewableAngle < maximumViewableAngle)
-                    {
-                        RaycastHit hit;
+                availableTargets.Add(lockOnTarget);
 
-                        if (Physics.Linecast(player.playerCombatManager.lockOnTransform.position, lockOnTarget.characterCombatManager.lockOnTransform.position, out hit, WorldUtilityManager.Singleton.GetEnviroLayers()))
-                        {
-                            continue;
-                        }
-                        else
-                        {
-                            availableTargets.Add(lockOnTarget);
-                        }
-                    }
-
-                }
             }
-            //sort through available targets to find one we lock onto first
-            for (int k = 0; k < availableTargets.Count; k++)
+            return availableTargets;
+        }        
+		
+		public CharacterManager HandleLocatingClosestLockOnTarget()
+        {
+            List<CharacterManager> availableTargets = HandleLocatingLockOnTargets();
+            CharacterManager closestTarget = null;
+
+            float shortestDistance = Mathf.Infinity;
+
+            for (int i = 0; i < availableTargets.Count; i++)
             {
-                if (availableTargets[k] != null)
+                if (availableTargets[i] == null)
+                    continue;
+
+                float distanceFromTarget = Vector3.Distance(player.transform.position, availableTargets[i].transform.position);
+
+                if (distanceFromTarget < shortestDistance)
                 {
-                    float distanceFromTarget = Vector3.Distance(player.transform.position, availableTargets[k].transform.position);
-                    Vector3 lockTargetsDirection = availableTargets[k].transform.position - player.transform.position;
-
-                    if (distanceFromTarget < shortestDistance)
-                    {
-                        shortestDistance = distanceFromTarget;
-                        nearestLockOnTarget = availableTargets[k];
-                    }
-
-                    if (player.playerNetworkManager.isLockedOn.Value)
-                    {
-                        Vector3 relativeEnemyPosition = player.transform.InverseTransformPoint(availableTargets[k].transform.position);
-                        var distanceFromLeftTarget = relativeEnemyPosition.x;
-                        var distanceFromRightTarget = relativeEnemyPosition.x;
-
-                        if (availableTargets[k] == player.playerCombatManager.currentTarget)
-                            continue;
-
-                        //check left side  for lock on targets
-                        if (relativeEnemyPosition.x <= 0.00 && distanceFromLeftTarget > shortestDistanceOfleftTarget)
-                        {
-                            shortestDistanceOfleftTarget = distanceFromLeftTarget;
-                            leftLockOnTarget = availableTargets[k];
-                        }
-                        //check right side for lock on targets
-                        else if (relativeEnemyPosition.x >= 0.00 && distanceFromRightTarget < shortestDistanceOfRightTarget)
-                        {
-                            shortestDistanceOfRightTarget = distanceFromRightTarget;
-                            rightLockOnTarget = availableTargets[k];
-                        }
-
-                    }
-                }
-                else
-                {
-                    ClearLockOnTargets();
-                    leftLockOnTarget = null;
-                    rightLockOnTarget = null;
-                    player.playerNetworkManager.isLockedOn.Value = false;
-
+                    shortestDistance = distanceFromTarget;
+                    closestTarget = availableTargets[i];
                 }
             }
+            return closestTarget;
+        }
+
+        public CharacterManager HandleLocatingClosestLeftLockOnTarget()
+        {
+            List<CharacterManager> availableTargets = HandleLocatingLockOnTargets();
+            CharacterManager closestTarget = null;
+
+            float shortestDistance = Mathf.Infinity;
+
+            for (int i = 0; i < availableTargets.Count; i++)
+            {
+                if (availableTargets[i] == null)
+                    continue;
+
+                Vector3 offset = player.playerCombatManager.currentTarget.transform.position - availableTargets[i].transform.position;
+                float distanceFromTarget = Vector3.Dot(offset, cameraObject.transform.right);
+
+                if (distanceFromTarget > 0 && distanceFromTarget < shortestDistance)
+                {
+                    shortestDistance = distanceFromTarget;
+                    closestTarget = availableTargets[i];
+                }
+            }
+            return closestTarget;
+        }
+
+        public CharacterManager HandleLocatingClosestRightLockOnTarget()
+        {
+            List<CharacterManager> availableTargets = HandleLocatingLockOnTargets();
+            CharacterManager closestTarget = null;
+
+            float shortestDistance = Mathf.Infinity;
+
+            for (int i = 0; i < availableTargets.Count; i++)
+            {
+                if (availableTargets[i] == null)
+                    continue;
+
+                Vector3 offset = player.playerCombatManager.currentTarget.transform.position - availableTargets[i].transform.position;
+                float distanceFromTarget = Vector3.Dot(offset, -cameraObject.transform.right);
+
+                if (distanceFromTarget > 0 && distanceFromTarget < shortestDistance)
+                {
+                    shortestDistance = distanceFromTarget;
+                    closestTarget = availableTargets[i];
+                }
+            }
+            return closestTarget;
         }
 
         public void ResetCameraZPosition()
@@ -355,85 +391,18 @@ namespace TraverserProject
             cameraObject.transform.localPosition = position;
         }
 
-        public void SetLockCameraHeight()
-        {
-            if (camerLockOnHeightCoroutine != null)
-            {
-                StopCoroutine(camerLockOnHeightCoroutine);
-            }
-
-            camerLockOnHeightCoroutine = StartCoroutine(SetCameraHeight());
-        }
-
-        public void ClearLockOnTargets()
-        {
-            nearestLockOnTarget = null;
-            PlayerUIManager.Singleton.playerUIHudManager.lockOnCrossHair.SetActive(false);
-            availableTargets.Clear();
-        }
 
         public IEnumerator WaitThenFindNewTarget()
         {
-            while (player.isPerformingAction)
+            while (player.isPerformingAction || player.playerNetworkManager.isAttacking.Value)
             {
                 yield return null;
             }
 
-            //ClearLockOnTargets();
-            HandleLocatingLockOnTargets();
-
-            if (nearestLockOnTarget != null)
-            {
-                player.playerCombatManager.SetTarget(nearestLockOnTarget);
-                player.playerNetworkManager.isLockedOn.Value = true;
-            }
+            CharacterManager target = HandleLocatingClosestLockOnTarget();
+            player.playerCombatManager.SetTarget(target);
 
 
-            yield return null;
-        }
-
-        public IEnumerator SetCameraHeight()
-        {
-            float duration = 1;
-            float timer = 0;
-
-            Vector3 velocity = Vector3.zero;
-            Vector3 newLockedCameraHeight = new Vector3(cameraPivotTransform.transform.localPosition.x, lockedCameraHeight);
-            Vector3 newUnlockedCameraHeight = new Vector3(cameraPivotTransform.transform.localPosition.x, unlockedCameraHeight);
-
-            while (timer < duration)
-            {
-                timer += Time.deltaTime;
-
-                if (player != null)
-                {
-                    if (player.playerCombatManager.currentTarget != null)
-                    {
-                        cameraPivotTransform.transform.localPosition = Vector3.SmoothDamp(cameraPivotTransform.transform.localPosition, newLockedCameraHeight, ref velocity, setCameraHeightSpeed);
-                        cameraPivotTransform.transform.localRotation = Quaternion.Slerp(cameraPivotTransform.transform.localRotation, Quaternion.Euler(0, 0, 0), lockOnTargetFollowSpeed);
-                    }
-                    else
-                    {
-                        cameraPivotTransform.transform.localPosition = Vector3.SmoothDamp(cameraPivotTransform.transform.localPosition, newUnlockedCameraHeight, ref velocity, setCameraHeightSpeed);
-                    }
-                }
-            }
-
-            yield return null;
-
-
-            if (player != null)
-            {
-                if (player.playerCombatManager.currentTarget != null)
-                {
-                    cameraPivotTransform.transform.localPosition = newLockedCameraHeight;
-                    cameraPivotTransform.transform.localRotation = Quaternion.Euler(0, 0, 0);
-                }
-                else
-                {
-                    cameraPivotTransform.transform.localPosition = newUnlockedCameraHeight;
-                }
-            }
             yield return null;
         }
 

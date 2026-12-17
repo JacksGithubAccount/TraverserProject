@@ -115,22 +115,40 @@ namespace TraverserProject
 
         public virtual void SetTarget(CharacterManager newTarget)
         {
-            if (character.IsOwner)
-            {
-                if (currentTarget != null)
-                    currentTarget.characterNetworkManager.RemoveCharacterFromListOfCharactersTargetingMeServerRpc(character.NetworkObjectId);
+            if (!character.IsOwner)
+                return;
 
-                if (newTarget != null)
-                {
-                    currentTarget = newTarget;
-                    character.characterNetworkManager.currentTargetNetworkObjectID.Value = newTarget.GetComponent<NetworkObject>().NetworkObjectId;
-                    newTarget.characterNetworkManager.AddCharacterToListOfCharactersTargetingMeServerRpc(character.NetworkObjectId);
-                }
-                else
-                {
-                    currentTarget = null;
-                    character.characterNetworkManager.ClearTargetServerRpc();
-                }
+            if (currentTarget != null)
+                currentTarget.characterNetworkManager.RemoveCharacterFromListOfCharactersTargetingMeServerRpc(character.NetworkObjectId);
+
+            if (newTarget == character || newTarget == null)
+            {
+                currentTarget = null;
+                character.characterNetworkManager.ClearTargetServerRpc();
+                character.characterNetworkManager.currentTargetNetworkObjectID.Value = 0;
+                character.characterNetworkManager.isLockedOn.Value = false;
+                return;
+            }
+
+
+            currentTarget = newTarget;
+            character.characterNetworkManager.isLockedOn.Value = true;
+            character.characterNetworkManager.currentTargetNetworkObjectID.Value = newTarget.GetComponent<NetworkObject>().NetworkObjectId;
+            newTarget.characterNetworkManager.AddCharacterToListOfCharactersTargetingMeServerRpc(character.NetworkObjectId);
+
+
+
+        }
+
+        public virtual bool CanITargetThisTarget(CharacterManager potentialTarget)
+        {
+            if (potentialTarget.characterGroup != character.characterGroup)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
             }
         }
 

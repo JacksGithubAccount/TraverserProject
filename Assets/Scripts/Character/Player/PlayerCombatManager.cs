@@ -29,8 +29,9 @@ namespace TraverserProject
             player = GetComponent<PlayerManager>();
         }
 
-        private void Start()
+        protected override void Start()
         {
+            base.Start();
             SceneManager.activeSceneChanged += OnSceneChanged;
         }
 
@@ -321,12 +322,17 @@ namespace TraverserProject
 
         public override void SetTarget(CharacterManager newTarget)
         {
-            base.SetTarget(newTarget);
+            if (!player.IsOwner)
+                return;
 
-            if (player.IsOwner)
+            if (newTarget != null)
             {
-                PlayerCamera.Singleton.SetLockCameraHeight();
+                // this is used so that the camera doesn't "snap" to lock on positions but quickly blends into them
+                PlayerCamera.Singleton.smoothedLockOnPosition = newTarget.characterCombatManager.lockOnTransform.position;
+                PlayerCamera.Singleton.lockOnPositionVelocity = Vector3.zero;
             }
+
+            base.SetTarget(newTarget);
         }
 
         //animation event calls

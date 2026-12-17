@@ -293,61 +293,46 @@ namespace TraverserProject
 
         private void HandleLockOnInput()
         {
-            if (player.playerNetworkManager.isLockedOn.Value)
-            {
-                if (player.playerCombatManager.currentTarget == null)
-                    return;
+            if (!player.playerNetworkManager.isLockedOn.Value)
+                return;
 
-                Vector3 targetLockOnTransform = PlayerCamera.Singleton.nearestLockOnTarget.characterCombatManager.lockOnTransform.transform.position;
-                Vector2 lockOnCrosshairPosition = RectTransformUtility.WorldToScreenPoint(PlayerCamera.Singleton.cameraObject, targetLockOnTransform);
-                PlayerUIManager.Singleton.playerUIHudManager.lockOnCrossHair.transform.position = lockOnCrosshairPosition;
-                PlayerUIManager.Singleton.playerUIHudManager.lockOnCrossHair.SetActive(true);
+            if (player.isDead.Value)
+                return;
 
-                if (player.playerCombatManager.currentTarget.isDead.Value)
-                {
-                    PlayerCamera.Singleton.ClearLockOnTargets();
-                    PlayerCamera.Singleton.HandleLocatingLockOnTargets();
-                    if (PlayerCamera.Singleton.nearestLockOnTarget == null)
-                    {
-                        PlayerCamera.Singleton.ClearLockOnTargets();
-                        player.playerCombatManager.SetTarget(null);
-                        player.playerNetworkManager.isLockedOn.Value = false;
-                    }
-                    else
-                    {
-                        player.playerCombatManager.SetTarget(PlayerCamera.Singleton.nearestLockOnTarget);
-                    }
-                }
-                if (lockOnCoroutine != null)
-                    StopCoroutine(lockOnCoroutine);
+            if (player.playerNetworkManager.isAiming.Value)
+                return;
 
-                lockOnCoroutine = StartCoroutine(PlayerCamera.Singleton.WaitThenFindNewTarget());
-
-
-            }
+            //if we are already locked on, reset being locked on
             if (lock_On_Input && player.playerNetworkManager.isLockedOn.Value)
             {
                 lock_On_Input = false;
-                PlayerCamera.Singleton.ClearLockOnTargets();
-                player.playerNetworkManager.isLockedOn.Value = false;
 
-                return;
+                //center the camer to last locked on target
+                Vector3 cameraYRotation = Vector3.zero;
+                Vector3 cameraXRotation = Vector3.zero;
+
+                cameraYRotation.y = PlayerCamera.Singleton.leftAndRightLookAngle;
+                cameraXRotation.x = PlayerCamera.Singleton.upAndDownLookAngle;
+
+                Quaternion targetYRotation = Quaternion.Euler(cameraYRotation);
+                Quaternion targetXRotation = Quaternion.Euler(cameraXRotation);
+
+                player.playerCombatManager.SetTarget(null);
+
+                PlayerCamera.Singleton.transform.rotation = targetYRotation;
+                PlayerCamera.Singleton.cameraPivotTransform.localRotation = targetXRotation;
+
             }
 
+            //if we are not already locked on, aquire closest target
             if (lock_On_Input && !player.playerNetworkManager.isLockedOn.Value)
             {
                 lock_On_Input = false;
 
-                PlayerCamera.Singleton.HandleLocatingLockOnTargets();
+                CharacterManager target = PlayerCamera.Singleton.HandleLocatingClosestLockOnTarget();
 
-
-                if (PlayerCamera.Singleton.nearestLockOnTarget != null)
-                {
-
-                    player.playerCombatManager.SetTarget(PlayerCamera.Singleton.nearestLockOnTarget);
-                    player.playerNetworkManager.isLockedOn.Value = true;
-
-                }
+                if (target != null)
+                    player.playerCombatManager.SetTarget(target);
             }
         }
 
@@ -357,30 +342,20 @@ namespace TraverserProject
             {
                 lockOn_Left_Input = false;
 
-                if (player.playerNetworkManager.isLockedOn.Value)
-                {
-                    PlayerCamera.Singleton.HandleLocatingLockOnTargets();
+                CharacterManager target = PlayerCamera.Singleton.HandleLocatingClosestLeftLockOnTarget();
 
-                    if (PlayerCamera.Singleton.leftLockOnTarget != null)
-                    {
-                        player.playerCombatManager.SetTarget(PlayerCamera.Singleton.leftLockOnTarget);
-                    }
-                }
+                if (target != null)
+                    player.playerCombatManager.SetTarget(target);
             }
 
             if (lockOn_Right_Input)
             {
                 lockOn_Right_Input = false;
 
-                if (player.playerNetworkManager.isLockedOn.Value)
-                {
-                    PlayerCamera.Singleton.HandleLocatingLockOnTargets();
+                CharacterManager target = PlayerCamera.Singleton.HandleLocatingClosestRightLockOnTarget();
 
-                    if (PlayerCamera.Singleton.rightLockOnTarget != null)
-                    {
-                        player.playerCombatManager.SetTarget(PlayerCamera.Singleton.rightLockOnTarget);
-                    }
-                }
+                if (target != null)
+                    player.playerCombatManager.SetTarget(target);
             }
         }
 
@@ -795,19 +770,19 @@ namespace TraverserProject
                 }
                 else
                 {
-                        var currentMenu = PlayerUIManager.Singleton.openMenus.Peek();
-                        currentMenu.CloseMenu();
-                        if (PlayerUIManager.Singleton.openMenus.Count > 0)
-                        {
-                            var nextMenu = PlayerUIManager.Singleton.openMenus.Peek();
-                            nextMenu.OpenMenu();
-                        }
-                        else
-                        {
-                            PlayerUIManager.Singleton.playerUIPopUpManager.CloseAllPopUpWindows();
-                            PlayerUIManager.Singleton.CloseAllMenuWindows();
-                        }
-                    
+                    var currentMenu = PlayerUIManager.Singleton.openMenus.Peek();
+                    currentMenu.CloseMenu();
+                    if (PlayerUIManager.Singleton.openMenus.Count > 0)
+                    {
+                        var nextMenu = PlayerUIManager.Singleton.openMenus.Peek();
+                        nextMenu.OpenMenu();
+                    }
+                    else
+                    {
+                        PlayerUIManager.Singleton.playerUIPopUpManager.CloseAllPopUpWindows();
+                        PlayerUIManager.Singleton.CloseAllMenuWindows();
+                    }
+
                 }
 
             }
