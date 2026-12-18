@@ -284,7 +284,7 @@ namespace TraverserProject
             {
                 CharacterManager lockOnTarget = colliders[i].GetComponent<CharacterManager>();
 
-                if (lockOnTarget != null)
+                if (lockOnTarget == null)
                     continue;
 
                 if (lockOnTarget.isDead.Value)

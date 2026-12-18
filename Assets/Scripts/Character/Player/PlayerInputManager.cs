@@ -31,6 +31,7 @@ namespace TraverserProject
         [Header("Player Action Input")]
         [SerializeField] bool dodgeInput = false;
         [SerializeField] bool sprintInput = false;
+        [SerializeField] bool walkInput = false;
         [SerializeField] bool jumpInput = false;
         [SerializeField] bool sneakInput = false;
         [SerializeField] bool switch_Right_Weapon_Input = false;
@@ -167,6 +168,9 @@ namespace TraverserProject
                 playerControls.PlayerActions.Sprint.performed += i => sprintInput = true;
                 playerControls.PlayerActions.Sprint.canceled += i => sprintInput = false;
 
+                playerControls.PlayerActions.Walk.performed += i => walkInput = true;
+                playerControls.PlayerActions.Walk.canceled += i => walkInput = false;
+
                 //Queued Inputs
                 playerControls.PlayerActions.QueRB.performed += i => QueInputs(ref que_RB_Input);
                 playerControls.PlayerActions.QueRT.performed += i => QueInputs(ref que_RT_Input);
@@ -292,10 +296,7 @@ namespace TraverserProject
 
 
         private void HandleLockOnInput()
-        {
-            if (!player.playerNetworkManager.isLockedOn.Value)
-                return;
-
+        {          
             if (player.isDead.Value)
                 return;
 
@@ -381,6 +382,10 @@ namespace TraverserProject
             {
                 moveAmount = 1;
             }
+
+            if (walkInput & moveAmount > 0.5f)
+                moveAmount = 0.5f;
+
             if (player == null)
                 return;
 

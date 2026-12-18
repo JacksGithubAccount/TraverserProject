@@ -21,14 +21,14 @@ namespace TraverserProject
         //queued scenes
         private List<string> queuedSceneIDs = new List<string>();
         private List<string> queuedUnloadSceneIDs = new List<string>();
-        private int queuedScenesToLoad = 0;
+        public int queuedScenesToLoad = 0;
         private int queuedScenesToUnload = 0;
         private Coroutine loadingAdditiveScenesCoroutine;
         private Coroutine unloadingAdditiveScenesCoroutine;
 
         //loading status
-        private bool sceneIsLoading = false;
-        private bool sceneIsUnloading = false;
+        public bool sceneIsLoading = false;
+        public bool sceneIsUnloading = false;
 
         //Scene Renderers
         private Coroutine requiredRenderersCoroutine;

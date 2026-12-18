@@ -1,14 +1,35 @@
-VBCSCompilerPreWarmer: watching VBCSCompiler (PID 28020)
-VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 28624)
-VBCSCompiler prewarm took 17.14 ms
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 4620)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 23712)
+VBCSCompiler prewarm took 82.59 ms
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jckzh" at "2026-12-13T18:21:23.5828422Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jckzh" at "2026-12-17T02:51:25.781696Z"
 Built from '6000.6/staging' branch; Version is '6000.6.6f1 (d20c9ac777da) revision 13765786'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 32689 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-13T18:21:23Z
+Date: 2026-12-17T02:51:25Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 7476, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              9f11f6c2afb7454883ec31506bb509f3
+  Correlation Id:          e7994295212f3e3bc9cef1b8432d6610
+  External correlation Id: 2083376785920096795
+  Machine Id:              o04YuWxx8h/oXiL0IyKSUt6Jz5g=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-jckzh" (connect: 0.00s, validation: 0.01s, handshake: 0.80s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jckzh-notifications" at "2026-12-17T02:51:26.5893963Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token hpZQIJ7oNS...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2473923282740-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.85s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Unity.exe
@@ -22,9 +43,9 @@ production
 -licensingIpc
 LicenseClient-jckzh
 -hubSessionId
-4b5ce4fe-8727-41ad-8c7c-4fc3a9a16704
+7d2c4f6a-8a3a-410e-8857-7035cfe4421c
 -accessToken
-f7iRvYdpm-nGlqmylX2Zsm99U5IgYwLTlYxf6f8rUIw002f
+hpZQIJ7oNSKLwMGKi5zfl2MWHzNtAU4RR2Sy0nrZJyg002f
 Successfully changed project path to: C:\Users\jckzh\source\repos\TraverserProject
 C:/Users/jckzh/source/repos/TraverserProject
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -64,41 +85,22 @@ C:/Users/jckzh/source/repos/TraverserProject
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 16736, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.18.3+d7ffd15
-  Session Id:              3ba1e41adb164d4c96a132699dee97a5
-  Correlation Id:          ec0a0e504a604a8bfb647aa2cb04f688
-  External correlation Id: 8629270136608255182
-  Machine Id:              o04YuWxx8h/oXiL0IyKSUt6Jz5g=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-jckzh" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jckzh-notifications" at "2026-12-13T18:21:23.6418718Z"
-[Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated the access token f7iRvYdpm-...
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: 2473923282740-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] Licensing Background thread has ended after 0.07s
-Player connection [25524]  Target information:
+Player connection [27528]  Target information:
 
-Player connection [25524]  * "[IP] 192.168.124.1 [Port] 55505 [Flags] 2 [Guid] 3255839892 [EditorId] 3255839892 [Version] 1048832 [Id] WindowsEditor(7,PotatoPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [27528]  * "[IP] 192.168.124.1 [Port] 55504 [Flags] 2 [Guid] 208534138 [EditorId] 208534138 [Version] 1048832 [Id] WindowsEditor(7,PotatoPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [25524]  * "[IP] 192.168.254.1 [Port] 55505 [Flags] 2 [Guid] 3255839892 [EditorId] 3255839892 [Version] 1048832 [Id] WindowsEditor(7,PotatoPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [27528]  * "[IP] 192.168.254.1 [Port] 55504 [Flags] 2 [Guid] 208534138 [EditorId] 208534138 [Version] 1048832 [Id] WindowsEditor(7,PotatoPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [25524]  * "[IP] 192.168.1.2 [Port] 55505 [Flags] 2 [Guid] 3255839892 [EditorId] 3255839892 [Version] 1048832 [Id] WindowsEditor(7,PotatoPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [27528]  * "[IP] 192.168.1.6 [Port] 55504 [Flags] 2 [Guid] 208534138 [EditorId] 208534138 [Version] 1048832 [Id] WindowsEditor(7,PotatoPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [25524] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [25524] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [27528]  * "[IP] 192.168.1.2 [Port] 55504 [Flags] 2 [Guid] 208534138 [EditorId] 208534138 [Version] 1048832 [Id] WindowsEditor(7,PotatoPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [27528] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [27528] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-16592" after 0.3 seconds.
+[Package Manager] Connected to IPC stream "Upm-14160" after 0.5 seconds.
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 Initialising UDS system complete:
@@ -111,7 +113,7 @@ Initialising UDS system complete:
   - Service connected: false
 Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Tools/Unity.DataStore.exe 
 Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/jckzh/source/repos/TraverserProjectUnity Data Store running and initialised
-Refreshing native plugins compatible for Editor in 3.21 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 3.86 ms, found 0 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -134,36 +136,36 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56592
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56160
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002844 seconds.
+Registered in 0.297223 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.893 seconds
-Domain Reload Profiling: 1667ms
-	BeginReloadAssembly (181ms)
-		CreateAndSetChildDomain (20ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (87ms)
-	LoadAllAssembliesAndSetupDomain (482ms)
-		LoadAssemblies (155ms)
-		TypeCache.Refresh (319ms)
-			TypeCache.ScanAssembly (301ms)
-		AnalyzeDomain (1ms)
-	FinalizeReload (894ms)
+- Finished resetting the current domain, in  1.871 seconds
+Domain Reload Profiling: 5089ms
+	BeginReloadAssembly (478ms)
+		CreateAndSetChildDomain (15ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (269ms)
+	initialDomainReloadingComplete (591ms)
+	LoadAllAssembliesAndSetupDomain (1868ms)
+		LoadAssemblies (452ms)
+		TypeCache.Refresh (1689ms)
+			TypeCache.ScanAssembly (1376ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (1873ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			BeforeProcessingInitializeOnLoad (139ms)
-			ProcessInitializeOnLoadAttributes (157ms)
-			ProcessInitializeOnLoadMethodAttributes (327ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (185ms)
+			ProcessInitializeOnLoadAttributes (178ms)
+			ProcessInitializeOnLoadMethodAttributes (553ms)
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
 [Package Manager] Restoring resolved packages state from cache
@@ -243,102 +245,102 @@ Application.AssetDatabase Initial Refresh Start
     com.community.netcode.transport.facepunch@file:C:\UnityPackages\multiplayer-community-contributions-main\Transports\com.community.netcode.transport.facepunch (location: C:\UnityPackages\multiplayer-community-contributions-main\Transports\com.community.netcode.transport.facepunch)
     com.veriorpies.parrelsync@file:C:\UnityPackages\ParrelSync-master\ParrelSync (location: C:\UnityPackages\ParrelSync-master\ParrelSync)
 [Subsystems] No new subsystems found in resolved package list.
-[Package Manager] Done registering packages in 0.03 seconds
+[Package Manager] Done registering packages in 0.04 seconds
 Starting: C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: C:/Users/jckzh/source/repos/TraverserProject
 warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
 warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
-ExitCode: 0 Duration: 0s970ms
+ExitCode: 0 Duration: 1s561ms
 [1010/1320  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-*** Tundra build success (0.93 seconds), 1 items updated, 1320 evaluated
-AssetDatabase: script compilation time: 1.553150s
+*** Tundra build success (1.46 seconds), 1 items updated, 1320 evaluated
+AssetDatabase: script compilation time: 3.157884s
 Begin MonoManager ReloadAssembly
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 137.47 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 212.37 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-TraverserProject
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.596 seconds
-Domain Reload Profiling: 4317ms
-	BeginReloadAssembly (425ms)
-		DisableScriptedObjects (40ms)
-		CreateAndSetChildDomain (167ms)
-	RebuildCommonClasses (10ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (113ms)
-	LoadAllAssembliesAndSetupDomain (2154ms)
-		LoadAssemblies (1674ms)
-		TypeCache.Refresh (250ms)
-			TypeCache.ScanAssembly (232ms)
-		AnalyzeDomain (136ms)
-			BuildScriptInfoCaches (122ms)
-			ResolveRequiredComponents (12ms)
-	FinalizeReload (1597ms)
+- Finished resetting the current domain, in  2.027 seconds
+Domain Reload Profiling: 6077ms
+	BeginReloadAssembly (549ms)
+		DisableScriptedObjects (74ms)
+		CreateAndSetChildDomain (189ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (149ms)
+	LoadAllAssembliesAndSetupDomain (3311ms)
+		LoadAssemblies (2707ms)
+		TypeCache.Refresh (338ms)
+			TypeCache.ScanAssembly (310ms)
+		AnalyzeDomain (146ms)
+			BuildScriptInfoCaches (127ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (2028ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (5ms)
-			BeforeProcessingInitializeOnLoad (136ms)
-			ProcessInitializeOnLoadAttributes (451ms)
-			ProcessInitializeOnLoadMethodAttributes (317ms)
-			AfterProcessingInitializeOnLoad (13ms)
-		AwakeInstancesAfterBackupRestoration (29ms)
+			BeforeProcessingInitializeOnLoad (153ms)
+			ProcessInitializeOnLoadAttributes (565ms)
+			ProcessInitializeOnLoadMethodAttributes (407ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (33ms)
 Starting new worker id: 0 with log in C:/Users/jckzh/source/repos/TraverserProject/Logs/AssetImportWorkerHW0.log
 
-Asset Pipeline Refresh (id=4dd449c8f4c83d8479df0ccf35c4ba9b): Total: 15.372 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=4a3786f1ef0e4be42905f7ddd9885991): Total: 22.715 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=10755 ms
-		Asset DB Callback time: managed=66 ms, native=47 ms
-		Scripting: domain reloads=1, domain reload time=2833 ms, compile time=1556 ms, other=113 ms
+		Asset DB Process Time: managed=0 ms, native=15066 ms
+		Asset DB Callback time: managed=73 ms, native=71 ms
+		Scripting: domain reloads=1, domain reload time=4193 ms, compile time=3161 ms, other=149 ms
 		Project Asset Count: scripts=2425, non-scripts=7653
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 53.137ms
-	ApplyChangesToAssetFolders: 1.773ms
-	Scan: 411.579ms
-	Collect global state as custom dependencies: 29.958ms
-	CategorizeScriptCompilationAssets: 1830.009ms
-	ProcessAssetsWithTransientArtifactChanges: 163.959ms
-	CategorizeAssets: 127.734ms
-	CompileScripts: 1555.656ms
-	ImportOutOfDateAssets: 1791.404ms (1778.205ms without children)
-		ReloadNativeAssets: 0.059ms
-		UnloadImportedAssets: 0.861ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.613ms
-		ImportSchedulerStart: 10.663ms
-	PostProcessAllAssets: 66.269ms
-		MonoPostProcessAllAssets: 66.149ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 36.531ms
-			SyncVS.PostprocessSyncProject 4.954ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.366ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.088ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 1.427ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.790ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.590ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.380ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.278ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.263ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.217ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.179ms
-	UnloadStreamsBegin: 3.517ms
-	PersistCurrentRevisions: 0.207ms
-	GenerateScriptTypeHashes: 6.949ms
-	GenerateScriptTypeSerializationHashes: 11.167ms
-	Untracked: 9304.118ms
+	InvokePackagesCallback: 77.939ms
+	ApplyChangesToAssetFolders: 2.443ms
+	Scan: 1191.348ms
+	Collect global state as custom dependencies: 53.530ms
+	CategorizeScriptCompilationAssets: 2291.226ms
+	ProcessAssetsWithTransientArtifactChanges: 228.655ms
+	CategorizeAssets: 177.478ms
+	CompileScripts: 3160.710ms
+	ImportOutOfDateAssets: 2327.462ms (2307.214ms without children)
+		ReloadNativeAssets: 0.233ms
+		UnloadImportedAssets: 0.872ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.417ms
+		ImportSchedulerStart: 16.723ms
+	PostProcessAllAssets: 73.226ms
+		MonoPostProcessAllAssets: 73.052ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 41.919ms
+			SyncVS.PostprocessSyncProject 4.838ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.740ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.019ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.873ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.162ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.622ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.355ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.309ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.264ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.208ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.175ms
+	UnloadStreamsBegin: 2.985ms
+	PersistCurrentRevisions: 0.269ms
+	GenerateScriptTypeHashes: 9.027ms
+	GenerateScriptTypeSerializationHashes: 14.178ms
+	Untracked: 13078.300ms
 
 Application.AssetDatabase Initial Refresh End
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Scanning for USB devices : 14.659ms
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Scanning for USB devices : 16.339ms
 Initializing Unity extensions:
 Worker ready: AssetImportWorkerHW0 0
 Unloading 111 Unused Serialized files (Serialized files now loaded: 0)
-Refreshing native plugins compatible for Editor in 4.02 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 4.66 ms, found 5 plugins.
 Serialized file "Assets/Data/Imports/JMO Assets/Cartoon FX Remaster/CFXR Assets/Graphics/cfxr magic star mesh.asset" contains a Mesh object at version 9, below the supported minimum (10). Open and re-save the file to upgrade.
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
@@ -368,14 +370,14 @@ UnityEditor.EditorApplication:Internal_RestoreLastOpenedScenes ()
 [C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
 
 Loaded scene 'Assets/Scenes/Main_Menu_01.unity'
-	Deserialize:            330.632 ms
-	Integration:            1987.560 ms
-	Integration of assets:  380.418 ms
-	Thread Wait Time:       -0.038 ms
-	Total Operation Time:   2698.572 ms
+	Deserialize:            420.586 ms
+	Integration:            2443.513 ms
+	Integration of assets:  464.906 ms
+	Thread Wait Time:       19.050 ms
+	Total Operation Time:   3348.056 ms
 Unloading 8775 unused Assets / (14.2 MB). Loaded Objects now: 30826.
 Memory consumption went from 0.76 GB to 0.75 GB.
-Total: 20.975400 ms (FindLiveObjects: 3.510900 ms CreateObjectMapping: 1.363500 ms MarkObjects: 10.174600 ms  DeleteObjects: 5.497700 ms)
+Total: 30.064700 ms (FindLiveObjects: 3.769800 ms CreateObjectMapping: 3.207000 ms MarkObjects: 16.000600 ms  DeleteObjects: 6.604200 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
 [LAYOUT] About to save layout C:\Users\jckzh\source\repos\TraverserProject\UserSettings\Layouts\default-6000.dwlt
@@ -386,32 +388,33 @@ This project uses Input Manager, which is marked for deprecation. To manage inpu
 <RI> Initializing input.
 Using Windows.Gaming.Input
 <RI> Input initialized.
-[Project] Loading completed in 29.361 seconds
-	Project init time: 				24.138 seconds
+[Project] Loading completed in 51.370 seconds
+	Project init time: 				44.494 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.302 seconds
-		Asset Database init time: 		0.736 seconds
-		Global illumination init time: 	0.003 seconds
-		Assemblies load time: 			1.740 seconds
-		Unity extensions init time: 	0.068 seconds
-		Asset Database refresh time: 	15.373 seconds
-	Scene opening time: 			5.014 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797186112828,"processId":16592,"projectLoad":29.3607731,"projectInit":24.1376864,"templateInit":0.0,"packageManagerInit":0.3020208,"assetDatabaseInit":0.7358199,"globalIlluminationInit":0.0027958,"assembliesLoad":1.7397858,"unityExtensionsInit":0.0681972,"assetDatabaseRefresh":15.3727613,"sceneOpening":5.0142688}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797186112828,"processId":16592,"editorVersion":"6000.6.6f1 (d20c9ac777da)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+		Package Manager init time: 		0.505 seconds
+		Asset Database init time: 		1.035 seconds
+		Global illumination init time: 	0.016 seconds
+		Assemblies load time: 			9.773 seconds
+		Unity extensions init time: 	0.040 seconds
+		Asset Database refresh time: 	22.716 seconds
+	Scene opening time: 			6.494 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797475937041,"processId":14160,"projectLoad":51.3704411,"projectInit":44.4941995,"templateInit":0.0,"packageManagerInit":0.5046935,"assetDatabaseInit":1.0345914,"globalIlluminationInit":0.0158236,"assembliesLoad":9.7728687,"unityExtensionsInit":0.0397234,"assetDatabaseRefresh":22.7164988,"sceneOpening":6.4939452}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797475937042,"processId":14160,"editorVersion":"6000.6.6f1 (d20c9ac777da)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
 GPU Resident Drawer created with GPU Occlusion Culling.
 Request Asset Garbage Collect because used heap size increased from 0.75 GB to 1.01 GB, exceeding the threshold of 256.0 MB.
 Unloading 825 Unused Serialized files (Serialized files now loaded: 0)
-Created GICache directory at C:/Users/jckzh/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.029s, timestamps: [30.838 - 30.867]
-Unloading 36 unused Assets / (401.6 KB). Loaded Objects now: 32714.
+Created GICache directory at C:/Users/jckzh/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.052s, timestamps: [53.379 - 53.431]
+Unloading 36 unused Assets / (396.5 KB). Loaded Objects now: 32714.
 Memory consumption went from 0.92 GB to 0.92 GB.
-Total: 23.992200 ms (FindLiveObjects: 2.977500 ms CreateObjectMapping: 1.780100 ms MarkObjects: 18.528400 ms  DeleteObjects: 0.231500 ms)
+Total: 30.871100 ms (FindLiveObjects: 3.300900 ms CreateObjectMapping: 2.373600 ms MarkObjects: 24.333200 ms  DeleteObjects: 0.344600 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "f7iRvYdp"... (expires: 2026-12-13T19:50:44Z)
+[Licensing::Module] Successfully updated access token: "hpZQIJ7o"... (expires: 2026-12-17T04:49:53Z)
 [Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=6d20861988fa916429bad5ad03ebe893): Total: 0.150 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=bebab4bdfe78c7742a4de969ec27c0fa): Total: 0.178 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 Couldn't find a readme
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
@@ -427,83 +430,1245 @@ UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
 
 Start Indexing on Editor startup
 [Indexing] Starting Initial Indexing for Assets
-[Licensing::Client] Successfully resolved entitlement details
+Starting new worker id: 1 with log in C:/Users/jckzh/source/repos/TraverserProject/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: d57d875cf21cc6b45b4bb089deb11b1b - Path: Assets/Scripts/Character/CharacterCombatManager.cs - Importer: PreviewImporter -> (ImportResultId: '7834d797bb979a4a5666ca6ffb9dcfd6') in 0.0430266 seconds
+Worker ready: AssetImportWorkerHW1 1
 TrimDiskCacheJob: Current cache size 2225mb
-Asset Pipeline Refresh (id=59f8ba43309d79c4fbc1f901e1d9c5a6): Total: 0.021 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-MonoPathRemapper: Attempts to remap: 35400; Successful remaps: 2
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 6.37 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=59b7aeb2bb5942a46b01883c7af38087): Total: 0.624 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=119 ms
+		Asset DB Callback time: managed=436 ms, native=66 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=2425, non-scripts=7653
+		Asset File Changes: new=0, changed=4, moved=0, deleted=0
+		Scan Filter Count: 0
+	ApplyChangesToAssetFolders: 0.224ms
+	Scan: 33.486ms
+	Collect global state as custom dependencies: 0.680ms
+	OnSourceAssetsModified: 2.145ms
+	CategorizeScriptCompilationAssets: 0.151ms
+	ProcessAssetsWithTransientArtifactChanges: 1.443ms
+	CategorizeAssets: 59.522ms
+	CompileScripts: 1.068ms
+	ImportOutOfDateAssets: 3.615ms (1.026ms without children)
+		ReloadNativeAssets: 0.387ms
+		UnloadImportedAssets: 0.263ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.506ms
+		ImportSchedulerStart: 0.431ms
+	PostProcessAllAssets: 450.951ms
+		XRBuildSystem.XRAssetImported 11.968ms
+		VCAutoAddAssetPostprocess 0.278ms
+		PostProcessCallbackCreateDeferredMaterials 0.124ms
+		MonoPostProcessAllAssets: 435.773ms
+			AssetPostprocessor.OnPostprocessAllAssets 289.453ms
+			NetworkPrefabProcessor.OnPostprocessAllAssets 115.550ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 4.141ms
+			VFXGraphPreprocessor.OnPostprocessAllAssets 3.303ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.587ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 2.025ms
+			SyncVS.PostprocessSyncProject 1.891ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.794ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 1.534ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 1.364ms
+			CubeLutAssetImporter.OnPostprocessAllAssets 0.871ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.796ms
+			AssetChangedListener.OnPostprocessAllAssets 0.748ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.702ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.648ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.623ms
+			CFXR_ShaderPostProcessor.OnPostprocessAllAssets 0.556ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.467ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.405ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.391ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.391ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.365ms
+			PostProcessor.OnPostprocessAllAssets 0.343ms
+			AssetEvents.OnPostprocessAllAssets 0.257ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.172ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.167ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.159ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.158ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.157ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.135ms
+	PostAssetChangesProfiler: 50.303ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.581ms
+	UnloadStreamsBegin: 2.746ms
+	PersistCurrentRevisions: 0.301ms
+	Untracked: 16.513ms
+
+Asset Pipeline Refresh (id=4b791b813032010428d3e66976e22365): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=dbe106d58443de74191a2e3a142161ad): Total: 0.007 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=cd31a15cddaec45438e798b5b1a27d8d): Total: 0.007 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/jckzh/source/repos/TraverserProject
+ExitCode: 0 Duration: 10s
+[1008/1320  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1312/1320  4s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Data\Imports\Diabolical Games\Destructible Objects\Scripts\DestructibleObject.cs(69,27): warning CS0109: The member 'DestructibleObject.rigidbody' does not hide an accessible member. The new keyword is not required.
+
+Assets\Scripts\Breakables\BreakableObject.cs(121,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Interactables\DoorInteractable.cs(248,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Interactables\ElevatorInteractable.cs(190,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Interactables\FogWallInteractable.cs(98,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Character\CharacterNetworkManager.cs(323,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Character\CharacterNetworkManager.cs(330,20): warning CS0618: 'RpcAttribute.RequireOwnership' is obsolete: 'RequireOwnership is deprecated. Please use InvokePermission = RpcInvokePermission.Owner or InvokePermission = RpcInvokePermission.Everyone instead.'
+
+Assets\Scripts\Character\CharacterNetworkManager.cs(347,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Character\CharacterNetworkManager.cs(485,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Character\CharacterNetworkManager.cs(536,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Character\CharacterNetworkManager.cs(587,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Character\CharacterNetworkManager.cs(640,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Character\CharacterNetworkManager.cs(691,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Interactables\PickUpItemInteractable.cs(210,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Interactables\ActivateOtherInteractableInteractable.cs(44,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Interactables\ShortcutInteractable.cs(120,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Interactables\CallElevatorLeverInteractable.cs(53,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\Interactables\Door2Interactable.cs(150,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+
+Assets\Scripts\World Manager\WorldLocationRendererManager.cs(100,108): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\World Manager\WorldLocationRendererManager.cs(100,47): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\World Manager\WorldLocationManager.cs(197,111): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\World Manager\WorldLocationManager.cs(197,63): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\World Manager\WorldLocationManager.cs(214,111): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\World Manager\WorldLocationManager.cs(214,63): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\Interactables\ActivateOtherInteractableInteractable.cs(16,31): warning CS0414: The field 'ActivateOtherInteractableInteractable.useOnce' is assigned but its value is never used
+
+Assets\Scripts\Interactables\ElevatorInteractable.cs(15,32): warning CS0414: The field 'ElevatorInteractable.networkPositionSmoothTime' is assigned but its value is never used
+
+Assets\Scripts\Character\Player\PlayerLocomotionManager.cs(36,32): warning CS0414: The field 'PlayerLocomotionManager.ladderClimbSpeed' is assigned but its value is never used
+
+Assets\Scripts\World Manager\WorldGameSessionManager.cs(23,23): warning UAC1001: Field 'currentLobby' type 'Steamworks.Data.Lobby?' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+
+Assets\Scripts\Character\Player\PlayerUI\PlayerUIManager.cs(43,36): warning UAC1009: Field 'openMenus' uses an unsupported type 'System.Collections.Generic.Stack<TraverserProject.PlayerUIMenu>'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+
+Assets\Scripts\Character\Player\PlayerUI\PlayerUIManager.cs(44,34): warning UAC1009: Field 'openSubmenus' uses an unsupported type 'System.Collections.Generic.Stack<UnityEngine.GameObject>'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+[1313/1320  3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[1314/1320  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 148 defines and 401 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Netcode.Editor.CodeGen.INetworkMessageILPP, Unity.Netcode.Editor.CodeGen.INetworkSerializableILPP, Unity.Netcode.Editor.CodeGen.NetworkBehaviourILPP, Unity.Netcode.Editor.CodeGen.RuntimeAccessModifiersILPP, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Netcode.Editor.CodeGen.INetworkMessageILPP
+
+running Unity.Netcode.Editor.CodeGen.INetworkSerializableILPP
+
+running Unity.Netcode.Editor.CodeGen.NetworkBehaviourILPP
+
+running Unity.Netcode.Editor.CodeGen.RuntimeAccessModifiersILPP
+[1315/1320  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1316/1320  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[1317/1320  5s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 150 defines and 379 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Netcode.Editor.CodeGen.INetworkMessageILPP, Unity.Netcode.Editor.CodeGen.INetworkSerializableILPP, Unity.Netcode.Editor.CodeGen.NetworkBehaviourILPP, Unity.Netcode.Editor.CodeGen.RuntimeAccessModifiersILPP, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Netcode.Editor.CodeGen.INetworkMessageILPP
+
+running Unity.Netcode.Editor.CodeGen.INetworkSerializableILPP
+
+running Unity.Netcode.Editor.CodeGen.NetworkBehaviourILPP
+
+running Unity.Netcode.Editor.CodeGen.RuntimeAccessModifiersILPP
+[1318/1320  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1319/1320  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (10.86 seconds), 9 items updated, 1320 evaluated
+Assets\Data\Imports\Diabolical Games\Destructible Objects\Scripts\DestructibleObject.cs(69,27): warning CS0109: The member 'DestructibleObject.rigidbody' does not hide an accessible member. The new keyword is not required.
+Assets\Scripts\Breakables\BreakableObject.cs(121,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Interactables\DoorInteractable.cs(248,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Interactables\ElevatorInteractable.cs(190,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Interactables\FogWallInteractable.cs(98,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Character\CharacterNetworkManager.cs(323,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Character\CharacterNetworkManager.cs(330,20): warning CS0618: 'RpcAttribute.RequireOwnership' is obsolete: 'RequireOwnership is deprecated. Please use InvokePermission = RpcInvokePermission.Owner or InvokePermission = RpcInvokePermission.Everyone instead.'
+Assets\Scripts\Character\CharacterNetworkManager.cs(347,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Character\CharacterNetworkManager.cs(485,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Character\CharacterNetworkManager.cs(536,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Character\CharacterNetworkManager.cs(587,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Character\CharacterNetworkManager.cs(640,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Character\CharacterNetworkManager.cs(691,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Interactables\PickUpItemInteractable.cs(210,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Interactables\ActivateOtherInteractableInteractable.cs(44,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Interactables\ShortcutInteractable.cs(120,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Interactables\CallElevatorLeverInteractable.cs(53,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\Interactables\Door2Interactable.cs(150,20): warning CS0618: 'ServerRpcAttribute.RequireOwnership' is obsolete: 'ServerRpc with RequireOwnership is deprecated. Use [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] or [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Owner)] instead.)]'
+Assets\Scripts\World Manager\WorldLocationRendererManager.cs(100,108): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\World Manager\WorldLocationRendererManager.cs(100,47): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\World Manager\WorldLocationManager.cs(197,111): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\World Manager\WorldLocationManager.cs(197,63): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\World Manager\WorldLocationManager.cs(214,111): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\World Manager\WorldLocationManager.cs(214,63): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\Interactables\ActivateOtherInteractableInteractable.cs(16,31): warning CS0414: The field 'ActivateOtherInteractableInteractable.useOnce' is assigned but its value is never used
+Assets\Scripts\Interactables\ElevatorInteractable.cs(15,32): warning CS0414: The field 'ElevatorInteractable.networkPositionSmoothTime' is assigned but its value is never used
+Assets\Scripts\Character\Player\PlayerLocomotionManager.cs(36,32): warning CS0414: The field 'PlayerLocomotionManager.ladderClimbSpeed' is assigned but its value is never used
+Assets\Scripts\World Manager\WorldGameSessionManager.cs(23,23): warning UAC1001: Field 'currentLobby' type 'Steamworks.Data.Lobby?' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+Assets\Scripts\Character\Player\PlayerUI\PlayerUIManager.cs(43,36): warning UAC1009: Field 'openMenus' uses an unsupported type 'System.Collections.Generic.Stack<TraverserProject.PlayerUIMenu>'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+Assets\Scripts\Character\Player\PlayerUI\PlayerUIManager.cs(44,34): warning UAC1009: Field 'openSubmenus' uses an unsupported type 'System.Collections.Generic.Stack<UnityEngine.GameObject>'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+GPU Resident Drawer disposed.
+Total cache size 268431440
+Total cache size after purge 268431440, took 00:00:01.0838711
+Refreshing native plugins compatible for Editor in 5.00 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  4.241 seconds
+Domain Reload Profiling: 6297ms
+	BeginReloadAssembly (1216ms)
+		ExecutionOrderSort (3ms)
+		DisableScriptedObjects (302ms)
+		CreateAndSetChildDomain (405ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (107ms)
+	LoadAllAssembliesAndSetupDomain (699ms)
+		LoadAssemblies (262ms)
+		TypeCache.Refresh (24ms)
+			TypeCache.ScanAssembly (8ms)
+		AnalyzeDomain (306ms)
+			BuildScriptInfoCaches (275ms)
+			ResolveRequiredComponents (27ms)
+	FinalizeReload (4242ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (319ms)
+			ProcessInitializeOnLoadAttributes (625ms)
+			ProcessInitializeOnLoadMethodAttributes (222ms)
+			AfterProcessingInitializeOnLoad (17ms)
+		ExecutionOrderSort2 (3ms)
+		AwakeInstancesAfterBackupRestoration (1990ms)
+Importing 'GUID: 7e240ffba03dac74fac5e974c4a46a58 - Path: Assets/Data/PreFabs/PlayerCamera.prefab' with importer (PrefabImporter)
+Imported 'GUID: 7e240ffba03dac74fac5e974c4a46a58' -> (Import Result ID: '3f1788eb531ac94645dedf13741e169c') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=10fcb38ba731c0f6fcc839b9d6a22982 DependenciesID=316573fa7513ae90fc2df4fbe2fdb966 StaticDependenciesID=d47f00d0caa2c07a767ed85cb46a3762 
+Refreshing native plugins compatible for Editor in 6.47 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=6864b70635877d54393fb050c7e5c36c): Total: 18.607 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=5 ms, native=4604 ms
+		Asset DB Callback time: managed=85 ms, native=29 ms
+		Scripting: domain reloads=1, domain reload time=2304 ms, compile time=11577 ms, other=0 ms
+		Project Asset Count: scripts=2425, non-scripts=7653
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 6.706ms
+	ApplyChangesToAssetFolders: 0.522ms
+	Collect global state as custom dependencies: 8.704ms
+	ProcessAssetsWithTransientArtifactChanges: 5.768ms
+	CategorizeAssets: 181.641ms
+	CompileScripts: 11577.483ms
+	ImportOutOfDateAssets: 4321.625ms (4255.028ms without children)
+		ImportManagerImport: 56.266ms (12.057ms without children)
+			UpdateCategorizedAssets: 0.125ms
+		CollectScriptTypesHashes: 4.236ms
+		ReloadNativeAssets: 2.150ms
+		UnloadImportedAssets: 3.361ms
+		ReloadImportedAssets: 5.573ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 4.322ms
+		ImportSchedulerStart: 0.436ms
+	PostProcessAllAssets: 88.170ms
+		XRBuildSystem.XRAssetImported 2.010ms
+		MonoPostProcessAllAssets: 85.381ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 14.225ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.637ms
+			AssetChangedListener.OnPostprocessAllAssets 7.465ms
+			AssetPostprocessor.OnPostprocessAllAssets 4.251ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 4.184ms
+			SyncVS.PostprocessSyncProject 3.860ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 3.328ms
+			VFXGraphPreprocessor.OnPostprocessAllAssets 2.902ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.492ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.075ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.925ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.551ms
+			NetworkPrefabProcessor.OnPostprocessAllAssets 1.309ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.305ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.177ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.899ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.785ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.715ms
+			CubeLutAssetImporter.OnPostprocessAllAssets 0.608ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.601ms
+			CFXR_ShaderPostProcessor.OnPostprocessAllAssets 0.529ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.526ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.522ms
+			PostProcessor.OnPostprocessAllAssets 0.427ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.406ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.399ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.371ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.368ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.295ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.251ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.221ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.221ms
+			AssetEvents.OnPostprocessAllAssets 0.200ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.195ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.194ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.185ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.179ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.174ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.133ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.084ms
+	PostAssetChangesProfiler: 24.284ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.733ms
+	PersistCurrentRevisions: 0.338ms
+	GenerateScriptTypeHashes: 11.419ms
+	GenerateScriptTypeSerializationHashes: 17.689ms
+	Untracked: 2371.977ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+GPU Resident Drawer created with GPU Occlusion Culling.
+GPU Resident Drawer disposed.
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 5.07 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  4.157 seconds
+Domain Reload Profiling: 5661ms
+	BeginReloadAssembly (956ms)
+		ExecutionOrderSort (3ms)
+		DisableScriptedObjects (170ms)
+		CreateAndSetChildDomain (395ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (111ms)
+	LoadAllAssembliesAndSetupDomain (398ms)
+		LoadAssemblies (270ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (38ms)
+			ResolveRequiredComponents (31ms)
+	FinalizeReload (4158ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (291ms)
+			ProcessInitializeOnLoadAttributes (603ms)
+			ProcessInitializeOnLoadMethodAttributes (313ms)
+			AfterProcessingInitializeOnLoad (19ms)
+		AwakeInstancesAfterBackupRestoration (1849ms)
+
+Asset Pipeline Refresh (id=04cfac6fe9f72ad4f9ad83ee240de75e): Total: 6.119 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=4452 ms
+		Asset DB Callback time: managed=50 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1614 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=2425, non-scripts=7653
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 5.337ms
+	ApplyChangesToAssetFolders: 0.618ms
+	Collect global state as custom dependencies: 4.326ms
+	ProcessAssetsWithTransientArtifactChanges: 0.417ms
+	CategorizeAssets: 187.049ms
+	CompileScripts: 1.358ms
+	ImportOutOfDateAssets: 4173.119ms (4168.818ms without children)
+		CollectScriptTypesHashes: 1.940ms
+		ReloadNativeAssets: 2.200ms
+		UnloadImportedAssets: 0.299ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.377ms
+		ImportSchedulerStart: 0.356ms
+	PostProcessAllAssets: 50.689ms
+		MonoPostProcessAllAssets: 50.683ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 22.619ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.637ms
+			AssetChangedListener.OnPostprocessAllAssets 7.465ms
+			SyncVS.PostprocessSyncProject 5.702ms
+			AssetPostprocessor.OnPostprocessAllAssets 4.251ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 4.184ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 3.328ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.283ms
+			VFXGraphPreprocessor.OnPostprocessAllAssets 2.902ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.075ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.905ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.551ms
+			NetworkPrefabProcessor.OnPostprocessAllAssets 1.309ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.023ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.899ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.768ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.661ms
+			CubeLutAssetImporter.OnPostprocessAllAssets 0.608ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.601ms
+			CFXR_ShaderPostProcessor.OnPostprocessAllAssets 0.529ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.526ms
+			PostProcessor.OnPostprocessAllAssets 0.427ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.406ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.399ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.371ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.369ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.368ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.321ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.274ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.251ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.221ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.221ms
+			AssetEvents.OnPostprocessAllAssets 0.200ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.194ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.192ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.185ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.179ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.149ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.133ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.084ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.636ms
+	UnloadStreamsBegin: 2.971ms
+	PersistCurrentRevisions: 0.223ms
+	GenerateScriptTypeHashes: 8.569ms
+	GenerateScriptTypeSerializationHashes: 13.488ms
+	Untracked: 1661.019ms
+
+Setting breakpad minidump AppID = 480
+SteamInternal_SetMinidumpSteamID:  Caching Steam ID:  76561198052973914 [API loaded no]
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            163.463 ms
+	Integration:            834.595 ms
+	Integration of assets:  0.158 ms
+	Thread Wait Time:       -0.100 ms
+	Total Operation Time:   998.116 ms
+GPU Resident Drawer created with GPU Occlusion Culling.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Scanning for USB devices : 16.718ms
+Scanning for USB devices : 15.874ms
+Scanning for USB devices : 12.304ms
+Scanning for USB devices : 17.600ms
+Scanning for USB devices : 14.619ms
+Scanning for USB devices : 12.987ms
+Scanning for USB devices : 13.879ms
+Scanning for USB devices : 17.989ms
+Scanning for USB devices : 13.497ms
+CREATE SAVE FILE, AT SAVE PATH: C:/Users/jckzh/AppData/LocalLow/DefaultCompany/TraverserProject\CharacterSlot_051
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.SaveFileDataWriter:CreateNewCharacterSaveFile (TraverserProject.CharacterSaveData) (at Assets/Scripts/SaveAndLoad/SaveFileDataWriter.cs:37)
+TraverserProject.WorldSaveGameManager:SaveGame () (at Assets/Scripts/World Manager/WorldSaveGameManager.cs:329)
+TraverserProject.WorldSaveGameManager:NewGame () (at Assets/Scripts/World Manager/WorldSaveGameManager.cs:305)
+TraverserProject.WorldSaveGameManager:AttemptToCreateNewGame () (at Assets/Scripts/World Manager/WorldSaveGameManager.cs:256)
+TraverserProject.TitleScreenManager:StartNewGame () (at Assets/Scripts/Menu Scene/TitleScreenManager.cs:103)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Runtime/UGUI/UI/Core/Button.cs:71)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Runtime/UGUI/UI/Core/Button.cs:115)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointerButton (UnityEngine.InputSystem.UI.PointerModel/ButtonState&,UnityEngine.EventSystems.PointerEventData) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:727)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointer (UnityEngine.InputSystem.UI.PointerModel&) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:486)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:Process () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:2405)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Runtime/UGUI/EventSystem/EventSystem.cs:527)
+
+(Filename: Assets/Scripts/SaveAndLoad/SaveFileDataWriter.cs Line: 37)
+
+spell has No Icon
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TravserserProject.PlayerUIHudManager:SetSpellQuickSlotIcon (int) (at Assets/Scripts/Character/Player/PlayerUI/PlayerUIHudManager.cs:279)
+TraverserProject.PlayerNetworkManager:OnCurrentSpellIDChange (int,int) (at Assets/Scripts/Character/Player/PlayerNetworkManager.cs:382)
+Unity.Netcode.NetworkVariable`1<int>:set_Value (int) (at ./Library/PackageCache/com.unity.netcode.gameobjects@277a288a1cea/Runtime/NetworkVariable/NetworkVariable.cs:165)
+TraverserProject.PlayerEquipmentManager:LoadSpellItemEquipment (TraverserProject.SpellItem) (at Assets/Scripts/Character/Player/PlayerEquipmentManager.cs:926)
+TraverserProject.PlayerManager:LoadGameDataFromCurrentCharacterData (TraverserProject.CharacterSaveData&) (at Assets/Scripts/Character/Player/PlayerManager.cs:726)
+TraverserProject.WorldSceneManager:LoadWorldScene (int) (at Assets/Scripts/World Manager/WorldSceneManager.cs:146)
+TraverserProject.WorldSaveGameManager:NewGame () (at Assets/Scripts/World Manager/WorldSaveGameManager.cs:306)
+TraverserProject.WorldSaveGameManager:AttemptToCreateNewGame () (at Assets/Scripts/World Manager/WorldSaveGameManager.cs:256)
+TraverserProject.TitleScreenManager:StartNewGame () (at Assets/Scripts/Menu Scene/TitleScreenManager.cs:103)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Runtime/UGUI/UI/Core/Button.cs:71)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Runtime/UGUI/UI/Core/Button.cs:115)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointerButton (UnityEngine.InputSystem.UI.PointerModel/ButtonState&,UnityEngine.EventSystems.PointerEventData) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:727)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:ProcessPointer (UnityEngine.InputSystem.UI.PointerModel&) (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:486)
+UnityEngine.InputSystem.UI.InputSystemUIInputModule:Process () (at ./Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs:2405)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@0b1771797efc/Runtime/UGUI/EventSystem/EventSystem.cs:527)
+
+(Filename: Assets/Scripts/Character/Player/PlayerUI/PlayerUIHudManager.cs Line: 279)
+
+Unloading 220 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 24.046900 ms
+NullReferenceException: Object reference not set to an instance of an object
+  at TraverserProject.AIPatrolPath.Awake () [0x00032] in C:\Users\jckzh\source\repos\TraverserProject\Assets\Scripts\Character\AICharacter\AIPatrolPath.cs:19 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+(Filename: Assets/Scripts/Character/AICharacter/AIPatrolPath.cs Line: 19)
+
+NullReferenceException: Object reference not set to an instance of an object
+  at TraverserProject.AIPatrolPath.Awake () [0x00032] in C:\Users\jckzh\source\repos\TraverserProject\Assets\Scripts\Character\AICharacter\AIPatrolPath.cs:19 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+(Filename: Assets/Scripts/Character/AICharacter/AIPatrolPath.cs Line: 19)
+
+NullReferenceException: Object reference not set to an instance of an object
+  at TraverserProject.AIPatrolPath.Awake () [0x00032] in C:\Users\jckzh\source\repos\TraverserProject\Assets\Scripts\Character\AICharacter\AIPatrolPath.cs:19 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+(Filename: Assets/Scripts/Character/AICharacter/AIPatrolPath.cs Line: 19)
+
+NullReferenceException: Object reference not set to an instance of an object
+  at TraverserProject.AIPatrolPath.Awake () [0x00032] in C:\Users\jckzh\source\repos\TraverserProject\Assets\Scripts\Character\AICharacter\AIPatrolPath.cs:19 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+(Filename: Assets/Scripts/Character/AICharacter/AIPatrolPath.cs Line: 19)
+
+NullReferenceException: Object reference not set to an instance of an object
+  at TraverserProject.WorldLocationRendererManager.Awake () [0x00019] in C:\Users\jckzh\source\repos\TraverserProject\Assets\Scripts\World Manager\WorldLocationRendererManager.cs:25 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+(Filename: Assets/Scripts/World Manager/WorldLocationRendererManager.cs Line: 25)
+
+Loaded scene 'Assets/Scenes/World_01.unity'
+	Deserialize:            616.649 ms
+	Integration:            240.944 ms
+	Integration of assets:  0.189 ms
+	Thread Wait Time:       114.348 ms
+	Total Operation Time:   972.130 ms
+Asset 'Knight': Transition 'Spell_Off_Fire_Ball_Start_01 -> Spell_Off_Fire_Ball_Charge_01' in state 'Spell_Off_Fire_Ball_Start_01' doesn't have an Exit Time or any condition, transition will be ignored
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Internal_CloneSingle (UnityEngine.Object)
+UnityEngine.Object:Instantiate<UnityEngine.GameObject> (UnityEngine.GameObject)
+TraverserProject.AICharacterSpawner:AttemptToSpawnCharacter () (at Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs:51)
+TraverserProject.WorldAIManager:SpawnCharacter (TraverserProject.AICharacterSpawner) (at Assets/Scripts/World Manager/WorldAIManager.cs:58)
+TraverserProject.AICharacterSpawner:Start () (at Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs:39)
+
+[Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs line 51]
+
+Asset 'Knight': Transition 'Spell_Off_Fire_Ball_Charge_01 -> Spell_Off_Fire_Ball_Release_01' in state 'Spell_Off_Fire_Ball_Charge_01' doesn't have an Exit Time or any condition, transition will be ignored
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Internal_CloneSingle (UnityEngine.Object)
+UnityEngine.Object:Instantiate<UnityEngine.GameObject> (UnityEngine.GameObject)
+TraverserProject.AICharacterSpawner:AttemptToSpawnCharacter () (at Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs:51)
+TraverserProject.WorldAIManager:SpawnCharacter (TraverserProject.AICharacterSpawner) (at Assets/Scripts/World Manager/WorldAIManager.cs:58)
+TraverserProject.AICharacterSpawner:Start () (at Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs:39)
+
+[Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs line 51]
+
+Unloading 8313 unused Assets / (12.5 MB). Loaded Objects now: 35287.
+Memory consumption went from 1.15 GB to 1.14 GB.
+Total: 76.899700 ms (FindLiveObjects: 9.971200 ms CreateObjectMapping: 4.046300 ms MarkObjects: 46.622100 ms  DeleteObjects: 15.519900 ms)
+
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_EntranceHall_Effects.unity'
+	Deserialize:            16.749 ms
+	Integration:            13.031 ms
+	Integration of assets:  0.010 ms
+	Thread Wait Time:       162.663 ms
+	Total Operation Time:   192.453 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_EntranceHall_Props.unity'
+	Deserialize:            61.311 ms
+	Integration:            33.941 ms
+	Integration of assets:  3.564 ms
+	Thread Wait Time:       30.771 ms
+	Total Operation Time:   129.588 ms
+BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Interactable/Double Door Interactable/Pivot/DoubleDoors/LeftPivot/Cube"
+BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Interactable/Double Door Interactable/Pivot/DoubleDoors/RightPivot/Cube.001"
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_EntranceHall_Spawners.unity'
+	Deserialize:            14.900 ms
+	Integration:            5.607 ms
+	Integration of assets:  0.448 ms
+	Thread Wait Time:       36.134 ms
+	Total Operation Time:   57.090 ms
+Asset 'Archer': Transition 'Spell_Off_Fire_Ball_Start_01 -> Spell_Off_Fire_Ball_Charge_01' in state 'Spell_Off_Fire_Ball_Start_01' doesn't have an Exit Time or any condition, transition will be ignored
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Internal_CloneSingle (UnityEngine.Object)
+UnityEngine.Object:Instantiate<UnityEngine.GameObject> (UnityEngine.GameObject)
+TraverserProject.AICharacterSpawner:AttemptToSpawnCharacter () (at Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs:51)
+TraverserProject.WorldAIManager:SpawnCharacter (TraverserProject.AICharacterSpawner) (at Assets/Scripts/World Manager/WorldAIManager.cs:58)
+TraverserProject.AICharacterSpawner:Start () (at Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs:39)
+
+[Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs line 51]
+
+Asset 'Archer': Transition 'Spell_Off_Fire_Ball_Charge_01 -> Spell_Off_Fire_Ball_Release_01' in state 'Spell_Off_Fire_Ball_Charge_01' doesn't have an Exit Time or any condition, transition will be ignored
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Internal_CloneSingle (UnityEngine.Object)
+UnityEngine.Object:Instantiate<UnityEngine.GameObject> (UnityEngine.GameObject)
+TraverserProject.AICharacterSpawner:AttemptToSpawnCharacter () (at Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs:51)
+TraverserProject.WorldAIManager:SpawnCharacter (TraverserProject.AICharacterSpawner) (at Assets/Scripts/World Manager/WorldAIManager.cs:58)
+TraverserProject.AICharacterSpawner:Start () (at Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs:39)
+
+[Assets/Scripts/Character/AICharacter/AICharacterSpawner.cs line 51]
+
+Playing Animation: Sleep_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.IdleState:SleepUntilDisturbed (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/IdleState.cs:188)
+TraverserProject.IdleState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/IdleState.cs:49)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Playing Animation: Sleep_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.IdleState:SleepUntilDisturbed (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/IdleState.cs:188)
+TraverserProject.IdleState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/IdleState.cs:49)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Playing Animation: Sleep_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.IdleState:SleepUntilDisturbed (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/IdleState.cs:188)
+TraverserProject.IdleState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/IdleState.cs:49)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_EntranceHall_Structure.unity'
+	Deserialize:            63.013 ms
+	Integration:            9.374 ms
+	Integration of assets:  0.323 ms
+	Thread Wait Time:       27.152 ms
+	Total Operation Time:   99.861 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_Basement_Effects.unity'
+	Deserialize:            24.964 ms
+	Integration:            11.795 ms
+	Integration of assets:  0.329 ms
+	Thread Wait Time:       20.406 ms
+	Total Operation Time:   57.493 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_Basement_Structure.unity'
+	Deserialize:            83.198 ms
+	Integration:            18.340 ms
+	Integration of assets:  0.317 ms
+	Thread Wait Time:       22.266 ms
+	Total Operation Time:   124.121 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_Basement_Props.unity'
+	Deserialize:            9.080 ms
+	Integration:            6.616 ms
+	Integration of assets:  0.056 ms
+	Thread Wait Time:       13.367 ms
+	Total Operation Time:   29.118 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_SideRoom_Effects.unity'
+	Deserialize:            17.517 ms
+	Integration:            8.452 ms
+	Integration of assets:  0.083 ms
+	Thread Wait Time:       15.050 ms
+	Total Operation Time:   41.102 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_SideRoom_Props.unity'
+	Deserialize:            30.618 ms
+	Integration:            4.587 ms
+	Integration of assets:  0.203 ms
+	Thread Wait Time:       23.991 ms
+	Total Operation Time:   59.400 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_SideRoom_Structure.unity'
+	Deserialize:            22.783 ms
+	Integration:            6.558 ms
+	Integration of assets:  0.397 ms
+	Thread Wait Time:       14.871 ms
+	Total Operation Time:   44.610 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_SideRoom_Spawners.unity'
+	Deserialize:            7.821 ms
+	Integration:            4.685 ms
+	Integration of assets:  0.067 ms
+	Thread Wait Time:       15.590 ms
+	Total Operation Time:   28.163 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_MainHall_Effects.unity'
+	Deserialize:            10.531 ms
+	Integration:            7.923 ms
+	Integration of assets:  0.130 ms
+	Thread Wait Time:       18.191 ms
+	Total Operation Time:   36.775 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_MainHall_Props.unity'
+	Deserialize:            68.453 ms
+	Integration:            14.372 ms
+	Integration of assets:  0.954 ms
+	Thread Wait Time:       36.669 ms
+	Total Operation Time:   120.448 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_MainHall_Structure.unity'
+	Deserialize:            48.607 ms
+	Integration:            14.405 ms
+	Integration of assets:  0.195 ms
+	Thread Wait Time:       27.409 ms
+	Total Operation Time:   90.615 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_MainHall_Spawners.unity'
+	Deserialize:            12.399 ms
+	Integration:            4.958 ms
+	Integration of assets:  0.997 ms
+	Thread Wait Time:       15.270 ms
+	Total Operation Time:   33.624 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_Corridor_Effects.unity'
+	Deserialize:            9.462 ms
+	Integration:            7.476 ms
+	Integration of assets:  0.533 ms
+	Thread Wait Time:       28.487 ms
+	Total Operation Time:   45.957 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_Corridor_Props.unity'
+	Deserialize:            8.590 ms
+	Integration:            3.933 ms
+	Integration of assets:  0.081 ms
+	Thread Wait Time:       21.990 ms
+	Total Operation Time:   34.595 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_Corridor_Spawners.unity'
+	Deserialize:            11.359 ms
+	Integration:            4.979 ms
+	Integration of assets:  0.082 ms
+	Thread Wait Time:       37.312 ms
+	Total Operation Time:   53.732 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_Corridor_Structure.unity'
+	Deserialize:            57.640 ms
+	Integration:            14.977 ms
+	Integration of assets:  0.265 ms
+	Thread Wait Time:       32.562 ms
+	Total Operation Time:   105.444 ms
+CREATE SAVE FILE, AT SAVE PATH: C:/Users/jckzh/AppData/LocalLow/DefaultCompany/TraverserProject\CharacterSlot_051
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.SaveFileDataWriter:CreateNewCharacterSaveFile (TraverserProject.CharacterSaveData) (at Assets/Scripts/SaveAndLoad/SaveFileDataWriter.cs:37)
+TraverserProject.WorldSaveGameManager:SaveGame () (at Assets/Scripts/World Manager/WorldSaveGameManager.cs:329)
+TraverserProject.Interactable:Interact (TraverserProject.PlayerManager) (at Assets/Interactable.cs:37)
+TraverserProject.DoorInteractable:Interact (TraverserProject.PlayerManager) (at Assets/Scripts/Interactables/DoorInteractable.cs:71)
+TraverserProject.PlayerInteractionManager:Interact () (at Assets/Scripts/Character/Player/PlayerInteractionManager.cs:92)
+TraverserProject.PlayerInputManager:HandleInteractionInput () (at Assets/Scripts/Character/Player/PlayerInputManager.cs:682)
+TraverserProject.PlayerInputManager:HandleAllInputs () (at Assets/Scripts/Character/Player/PlayerInputManager.cs:228)
+TraverserProject.PlayerInputManager:Update () (at Assets/Scripts/Character/Player/PlayerInputManager.cs:202)
+
+(Filename: Assets/Scripts/SaveAndLoad/SaveFileDataWriter.cs Line: 37)
+
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_ThroneRoom_Effects.unity'
+	Deserialize:            11.358 ms
+	Integration:            12.444 ms
+	Integration of assets:  0.122 ms
+	Thread Wait Time:       44.276 ms
+	Total Operation Time:   68.199 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_ThroneRoom_Props.unity'
+	Deserialize:            8.744 ms
+	Integration:            4.014 ms
+	Integration of assets:  0.109 ms
+	Thread Wait Time:       45.889 ms
+	Total Operation Time:   58.755 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_ThroneRoom_Structure.unity'
+	Deserialize:            46.906 ms
+	Integration:            10.274 ms
+	Integration of assets:  0.566 ms
+	Thread Wait Time:       20.655 ms
+	Total Operation Time:   78.401 ms
+Loaded scene 'Assets/Data/WorldLocations/Area_01_Dungeon_ThroneRoom_Spawners.unity'
+	Deserialize:            13.051 ms
+	Integration:            4.277 ms
+	Integration of assets:  0.081 ms
+	Thread Wait Time:       109.846 ms
+	Total Operation Time:   127.256 ms
+Playing Animation: Turn_Right_45
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.AICharacterCombatManager:PivotTowardsTarget (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/AICharacterCombatManager.cs:390)
+TraverserProject.AICharacterCombatManager:FindATargetViaLineOfSight (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/AICharacterCombatManager.cs:376)
+TraverserProject.IdleState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/IdleState.cs:38)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Playing Animation: Turn_Left_45
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.AICharacterCombatManager:PivotTowardsTarget (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/AICharacterCombatManager.cs:394)
+TraverserProject.PursueTargetState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/PursueTargetState.cs:35)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Playing Animation: Attack_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.AICharacterAttackAction:AttemptToPerformAction (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/Action/AICharacterAttackAction.cs:34)
+TraverserProject.AttackState:PerformAttack (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:104)
+TraverserProject.AttackState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:49)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Playing Animation: Attack_01_Combo
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.AICharacterAttackAction:AttemptToPerformAction (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/Action/AICharacterAttackAction.cs:34)
+TraverserProject.AttackState:PerformCombo (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:135)
+TraverserProject.AttackState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:41)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Playing Animation: hit_Forward_Ping_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetLocalAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:219)
+TraverserProject.TakeDamageEffect:PlayDirectionalBasedDamageAnimation (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:270)
+TraverserProject.TakeDamageEffect:ProcessEffect (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:38)
+TraverserProject.CharacterEffectsManager:ProcessInstantEffect (TraverserProject.InstantCharacterEffect) (at Assets/Scripts/Character/CharacterEffectsManager.cs:69)
+TraverserProject.ManualDamageCollider:DamageTarget (TraverserProject.CharacterManager) (at Assets/Scripts/Colliders/ManualDamageCollider.cs:80)
+TraverserProject.ManualDamageCollider:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/Colliders/ManualDamageCollider.cs:42)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 219)
+
+Playing Animation: hit_Forward_Medium_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetLocalAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:219)
+TraverserProject.TakeDamageEffect:PlayDirectionalBasedDamageAnimation (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:265)
+TraverserProject.TakeDamageEffect:ProcessEffect (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:38)
+TraverserProject.CharacterEffectsManager:ProcessInstantEffect (TraverserProject.InstantCharacterEffect) (at Assets/Scripts/Character/CharacterEffectsManager.cs:69)
+TraverserProject.MeleeWeaponDamageCollider:DamageTarget (TraverserProject.CharacterManager) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:365)
+TraverserProject.MeleeWeaponDamageCollider:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:104)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 219)
+
+Playing Animation: Attack_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.AICharacterAttackAction:AttemptToPerformAction (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/Action/AICharacterAttackAction.cs:34)
+TraverserProject.AttackState:PerformAttack (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:104)
+TraverserProject.AttackState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:49)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Playing Animation: hit_Forward_Ping_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetLocalAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:219)
+TraverserProject.TakeDamageEffect:PlayDirectionalBasedDamageAnimation (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:270)
+TraverserProject.TakeDamageEffect:ProcessEffect (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:38)
+TraverserProject.CharacterEffectsManager:ProcessInstantEffect (TraverserProject.InstantCharacterEffect) (at Assets/Scripts/Character/CharacterEffectsManager.cs:69)
+TraverserProject.ManualDamageCollider:DamageTarget (TraverserProject.CharacterManager) (at Assets/Scripts/Colliders/ManualDamageCollider.cs:80)
+TraverserProject.ManualDamageCollider:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/Colliders/ManualDamageCollider.cs:42)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 219)
+
+Playing Animation: Attack_01_Combo
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.AICharacterAttackAction:AttemptToPerformAction (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/Action/AICharacterAttackAction.cs:34)
+TraverserProject.AttackState:PerformCombo (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:135)
+TraverserProject.AttackState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:41)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Playing Animation: hit_Forward_Medium_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetLocalAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:219)
+TraverserProject.TakeDamageEffect:PlayDirectionalBasedDamageAnimation (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:265)
+TraverserProject.TakeDamageEffect:ProcessEffect (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:38)
+TraverserProject.CharacterEffectsManager:ProcessInstantEffect (TraverserProject.InstantCharacterEffect) (at Assets/Scripts/Character/CharacterEffectsManager.cs:69)
+TraverserProject.MeleeWeaponDamageCollider:DamageTarget (TraverserProject.CharacterManager) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:365)
+TraverserProject.MeleeWeaponDamageCollider:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:104)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 219)
+
+Playing Animation: hit_Left_Medium_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetLocalAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:219)
+TraverserProject.TakeDamageEffect:PlayDirectionalBasedDamageAnimation (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:265)
+TraverserProject.TakeDamageEffect:ProcessEffect (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:38)
+TraverserProject.CharacterEffectsManager:ProcessInstantEffect (TraverserProject.InstantCharacterEffect) (at Assets/Scripts/Character/CharacterEffectsManager.cs:69)
+TraverserProject.MeleeWeaponDamageCollider:DamageTarget (TraverserProject.CharacterManager) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:365)
+TraverserProject.MeleeWeaponDamageCollider:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:104)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 219)
+
+Playing Animation: Turn_Left_45
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.AICharacterCombatManager:PivotTowardsTarget (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/AICharacterCombatManager.cs:394)
+TraverserProject.CombatStanceState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/CombatStanceState.cs:80)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Playing Animation: hit_Forward_Medium_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetLocalAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:219)
+TraverserProject.TakeDamageEffect:PlayDirectionalBasedDamageAnimation (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:265)
+TraverserProject.TakeDamageEffect:ProcessEffect (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:38)
+TraverserProject.CharacterEffectsManager:ProcessInstantEffect (TraverserProject.InstantCharacterEffect) (at Assets/Scripts/Character/CharacterEffectsManager.cs:69)
+TraverserProject.MeleeWeaponDamageCollider:DamageTarget (TraverserProject.CharacterManager) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:365)
+TraverserProject.MeleeWeaponDamageCollider:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:104)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 219)
+
+Playing Animation: hit_Left_Medium_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetLocalAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:219)
+TraverserProject.TakeDamageEffect:PlayDirectionalBasedDamageAnimation (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:265)
+TraverserProject.TakeDamageEffect:ProcessEffect (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:38)
+TraverserProject.CharacterEffectsManager:ProcessInstantEffect (TraverserProject.InstantCharacterEffect) (at Assets/Scripts/Character/CharacterEffectsManager.cs:69)
+TraverserProject.MeleeWeaponDamageCollider:DamageTarget (TraverserProject.CharacterManager) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:365)
+TraverserProject.MeleeWeaponDamageCollider:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:104)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 219)
+
+Playing Animation: Attack_02
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.AICharacterAttackAction:AttemptToPerformAction (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/Action/AICharacterAttackAction.cs:34)
+TraverserProject.AttackState:PerformAttack (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:104)
+TraverserProject.AttackState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:49)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Stamina drain: 26
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.PlayerCombatManager:DrainStaminaBasedOnAttack () (at Assets/Scripts/Character/Player/PlayerCombatManager.cs:319)
+
+(Filename: Assets/Scripts/Character/Player/PlayerCombatManager.cs Line: 319)
+
+Stamina drain: 18
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.PlayerCombatManager:DrainStaminaBasedOnAttack () (at Assets/Scripts/Character/Player/PlayerCombatManager.cs:319)
+
+(Filename: Assets/Scripts/Character/Player/PlayerCombatManager.cs Line: 319)
+
+Playing Animation: Throw_Item_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.BombItem:AttemptToUseItem (TraverserProject.PlayerManager) (at Assets/Scripts/Items/Quick Slot Items/Throwable/BombItem.cs:16)
+TraverserProject.PlayerInputManager:HandleUseItemInput () (at Assets/Scripts/Character/Player/PlayerInputManager.cs:245)
+TraverserProject.PlayerInputManager:HandleAllInputs () (at Assets/Scripts/Character/Player/PlayerInputManager.cs:206)
+TraverserProject.PlayerInputManager:Update () (at Assets/Scripts/Character/Player/PlayerInputManager.cs:202)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Playing Animation: hit_Backward_Medium_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetLocalAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:219)
+TraverserProject.TakeDamageEffect:PlayDirectionalBasedDamageAnimation (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:265)
+TraverserProject.TakeDamageEffect:ProcessEffect (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:38)
+TraverserProject.CharacterEffectsManager:ProcessInstantEffect (TraverserProject.InstantCharacterEffect) (at Assets/Scripts/Character/CharacterEffectsManager.cs:69)
+TraverserProject.ExplosionDamageCollider:DamageTarget (TraverserProject.CharacterManager) (at Assets/Scripts/Colliders/ExplosionDamageCollider.cs:133)
+TraverserProject.ExplosionDamageCollider:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/Colliders/ExplosionDamageCollider.cs:86)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 219)
+
+Stamina Regeneration Amount: 50
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TravserserProject.CharacterStatsManager:RegenerateStamina () (at Assets/Scripts/Character/CharacterStatsManager.cs:199)
+TraverserProject.PlayerManager:Update () (at Assets/Scripts/Character/Player/PlayerManager.cs:62)
+
+(Filename: Assets/Scripts/Character/CharacterStatsManager.cs Line: 199)
+
+Stamina Regeneration Amount: 50
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TravserserProject.CharacterStatsManager:RegenerateStamina () (at Assets/Scripts/Character/CharacterStatsManager.cs:199)
+TraverserProject.PlayerManager:Update () (at Assets/Scripts/Character/Player/PlayerManager.cs:62)
+
+(Filename: Assets/Scripts/Character/CharacterStatsManager.cs Line: 199)
+
+Stamina Regeneration Amount: 50
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TravserserProject.CharacterStatsManager:RegenerateStamina () (at Assets/Scripts/Character/CharacterStatsManager.cs:199)
+TraverserProject.PlayerManager:Update () (at Assets/Scripts/Character/Player/PlayerManager.cs:62)
+
+(Filename: Assets/Scripts/Character/CharacterStatsManager.cs Line: 199)
+
+Playing Animation: Attack_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.AICharacterAttackAction:AttemptToPerformAction (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/Action/AICharacterAttackAction.cs:34)
+TraverserProject.AttackState:PerformAttack (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:104)
+TraverserProject.AttackState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/AttackState.cs:49)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Stamina drain: 26
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.PlayerCombatManager:DrainStaminaBasedOnAttack () (at Assets/Scripts/Character/Player/PlayerCombatManager.cs:319)
+
+(Filename: Assets/Scripts/Character/Player/PlayerCombatManager.cs Line: 319)
+
+Playing Animation: hit_Left_Medium_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetLocalAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:219)
+TraverserProject.TakeDamageEffect:PlayDirectionalBasedDamageAnimation (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:265)
+TraverserProject.TakeDamageEffect:ProcessEffect (TraverserProject.CharacterManager) (at Assets/Scripts/Effects/Instant/TakeDamageEffect.cs:38)
+TraverserProject.CharacterEffectsManager:ProcessInstantEffect (TraverserProject.InstantCharacterEffect) (at Assets/Scripts/Character/CharacterEffectsManager.cs:69)
+TraverserProject.MeleeWeaponDamageCollider:DamageTarget (TraverserProject.CharacterManager) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:365)
+TraverserProject.MeleeWeaponDamageCollider:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/Colliders/MeleeWeaponDamageCollider.cs:104)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 219)
+
+Playing Animation: Turn_Right_45
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.CharacterAnimatorManager:PlayTargetActionAnimation (string,bool,bool,bool,bool,bool,bool) (at Assets/Scripts/Character/CharacterAnimatorManager.cs:170)
+TraverserProject.AICharacterCombatManager:PivotTowardsTarget (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/AICharacterCombatManager.cs:390)
+TraverserProject.CombatStanceState:Tick (TraverserProject.AICharacterManager) (at Assets/Scripts/Character/AICharacter/State/CombatStanceState.cs:80)
+TraverserProject.AICharacterManager:ProcessStateMachine () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:189)
+TraverserProject.AICharacterManager:Update () (at Assets/Scripts/Character/AICharacter/AICharacterManager.cs:150)
+
+(Filename: Assets/Scripts/Character/CharacterAnimatorManager.cs Line: 170)
+
+Stamina drain: 26
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.PlayerCombatManager:DrainStaminaBasedOnAttack () (at Assets/Scripts/Character/Player/PlayerCombatManager.cs:319)
+
+(Filename: Assets/Scripts/Character/Player/PlayerCombatManager.cs Line: 319)
+
+Stamina drain: 26
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TraverserProject.PlayerCombatManager:DrainStaminaBasedOnAttack () (at Assets/Scripts/Character/Player/PlayerCombatManager.cs:319)
+
+(Filename: Assets/Scripts/Character/Player/PlayerCombatManager.cs Line: 319)
+
+GPU Resident Drawer disposed.
+Unloading 356 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            99.143 ms
+	Integration:            277.267 ms
+	Integration of assets:  3.429 ms
+	Thread Wait Time:       -0.041 ms
+	Total Operation Time:   379.798 ms
+Unloading 1866 unused Assets / (118.7 MB). Loaded Objects now: 33067.
+Memory consumption went from 1.18 GB to 1.06 GB.
+Total: 56.089200 ms (FindLiveObjects: 3.657900 ms CreateObjectMapping: 0.959300 ms MarkObjects: 44.430000 ms  DeleteObjects: 6.390600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+GPU Resident Drawer created with GPU Occlusion Culling.
+Asset Pipeline Refresh (id=59264fd7ff130c2499e171c9ac567666): Total: 0.056 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '1234d6af70f66210ce7cfda4e66e8b00') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1def488656846da6ef2e03206928b0e0 StaticDependenciesID=a0cf3dfdae99c755d92b7948d1cfcae0 
+Importing 'GUID: 28c594378528e524caff8a848c745ab4 - Path: Assets/IconMakerRenderTexture.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 28c594378528e524caff8a848c745ab4' -> (Import Result ID: '233934d5edde93962ff0f6926fe6a915') in 0.009 seconds [static dependencies only]. Details - ImportResultOutputID=0adf8dca1f8dd3b71dfddf1c9230dae4 DependenciesID=7547e59cfc7ad8bf4db4b4d7e4622d5a StaticDependenciesID=a2df14f7d483fca12fb336e38546732d 
+Importing 'GUID: cab9102fefe99d24d85c5e6481fd83ea - Path: Assets/PlayerPreviewRenderTexture.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: cab9102fefe99d24d85c5e6481fd83ea' -> (Import Result ID: 'dcfdf2e61efe9fd098812504b1d3b00e') in 0.009 seconds [static dependencies only]. Details - ImportResultOutputID=ca4dc39e9edb7ce7ffcd2d13cb99b4f0 DependenciesID=33bac70761532a7be03a6e8c32fcf04d StaticDependenciesID=16dc1418fdf6aae644f8ca9c62c159ca 
+Refreshing native plugins compatible for Editor in 4.36 ms, found 5 plugins.
+Asset Pipeline Refresh (id=7e81c58d91cfedb40b54786030885ce8): Total: 0.215 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 54074ccbad7792b4ab323ea7cee4fe2e - Path: Assets/Scenes/Main_Menu_01.unity' with importer (DefaultImporter)
+Imported 'GUID: 54074ccbad7792b4ab323ea7cee4fe2e' -> (Import Result ID: '7baeaf93972b89aabe3e7c120961f682') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=f6c3f469b5d908257fd4ef244659583a DependenciesID=60ff20b5382090096236d897b028a9bf StaticDependenciesID=41234f0541bcd0b6adf1a2ca7a2d79f7 
+Refreshing native plugins compatible for Editor in 4.24 ms, found 5 plugins.
+Asset Pipeline Refresh (id=c8687a342378ccf42b7a9999818662c8): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+MonoPathRemapper: Attempts to remap: 51111; Successful remaps: 14
 Serialized file version minimum: 22, current 23
 [LAYOUT] About to save layout C:\Users\jckzh\source\repos\TraverserProject\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/jckzh/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
-Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '1234d6af70f66210ce7cfda4e66e8b00') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1def488656846da6ef2e03206928b0e0 StaticDependenciesID=a0cf3dfdae99c755d92b7948d1cfcae0 
-Importing 'GUID: 28c594378528e524caff8a848c745ab4 - Path: Assets/IconMakerRenderTexture.renderTexture' with importer (NativeFormatImporter)
-Imported 'GUID: 28c594378528e524caff8a848c745ab4' -> (Import Result ID: '233934d5edde93962ff0f6926fe6a915') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=0adf8dca1f8dd3b71dfddf1c9230dae4 DependenciesID=7547e59cfc7ad8bf4db4b4d7e4622d5a StaticDependenciesID=a2df14f7d483fca12fb336e38546732d 
-Importing 'GUID: cab9102fefe99d24d85c5e6481fd83ea - Path: Assets/PlayerPreviewRenderTexture.renderTexture' with importer (NativeFormatImporter)
-Imported 'GUID: cab9102fefe99d24d85c5e6481fd83ea' -> (Import Result ID: 'dcfdf2e61efe9fd098812504b1d3b00e') in 0.009 seconds [static dependencies only]. Details - ImportResultOutputID=ca4dc39e9edb7ce7ffcd2d13cb99b4f0 DependenciesID=33bac70761532a7be03a6e8c32fcf04d StaticDependenciesID=16dc1418fdf6aae644f8ca9c62c159ca 
-Refreshing native plugins compatible for Editor in 5.65 ms, found 5 plugins.
-
-Asset Pipeline Refresh (id=3d1fd07e9cb02df40bf34639425d66d7): Total: 0.356 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-	(Values over 0.05ms)
-	Summary:
-		Imports: total=3 (actual=3, local cache=0, cache server=0)
-		Asset DB Process Time: managed=1 ms, native=52 ms
-		Asset DB Callback time: managed=280 ms, native=20 ms
-		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
-		Project Asset Count: scripts=2425, non-scripts=7653
-		Asset File Changes: new=0, changed=0, moved=0, deleted=0
-		Scan Filter Count: 4
-	ApplyChangesToAssetFolders: 0.114ms
-	Scan: 13.109ms
-	Collect global state as custom dependencies: 0.458ms
-	ProcessAssetsWithTransientArtifactChanges: 0.087ms
-	CategorizeAssets: 5.202ms
-	ImportOutOfDateAssets: 29.393ms (0.341ms without children)
-		ImportManagerImport: 26.751ms (2.737ms without children)
-			UpdateCategorizedAssets: 0.071ms
-		ReloadNativeAssets: 0.463ms
-		UnloadImportedAssets: 0.230ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.208ms
-		ImportSchedulerStart: 0.393ms
-	PostProcessAllAssets: 293.006ms
-		XRBuildSystem.XRAssetImported 11.404ms
-		MonoPostProcessAllAssets: 280.827ms
-			AssetPostprocessor.OnPostprocessAllAssets 166.809ms
-			NetworkPrefabProcessor.OnPostprocessAllAssets 77.539ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.764ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 4.153ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 3.760ms
-			VFXGraphPreprocessor.OnPostprocessAllAssets 3.224ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 2.142ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.680ms
-			ConfigAssetsTracker.OnPostprocessAllAssets 1.045ms
-			MaterialPostprocessor.OnPostprocessAllAssets 0.891ms
-			SyncVS.PostprocessSyncProject 0.805ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.761ms
-			CubeLutAssetImporter.OnPostprocessAllAssets 0.663ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.526ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 0.524ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.473ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.461ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.441ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.404ms
-			PostProcessor.OnPostprocessAllAssets 0.363ms
-			AssetEvents.OnPostprocessAllAssets 0.330ms
-			CFXR_ShaderPostProcessor.OnPostprocessAllAssets 0.316ms
-			AssetChangedListener.OnPostprocessAllAssets 0.308ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.265ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.219ms
-			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.209ms
-			SamplePostprocessor.OnPostprocessAllAssets 0.193ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.177ms
-			ThemePostprocessor.OnPostprocessAllAssets 0.156ms
-			AssetReloadNotifier.OnPostprocessAllAssets 0.148ms
-			AudioContainerPostProcessor.OnPostprocessAllAssets 0.105ms
-	PostAssetChangesProfiler: 8.810ms
-	GatherAllCurrentPrimaryImportResultRevisions: 1.083ms
-	PersistCurrentRevisions: 0.293ms
-	UnloadStreamsEnd: 0.059ms
-	Untracked: 4.602ms
-
+Importing 'GUID: 63935a8245246624f9a9711776c74320 - Path: Assets/Scenes/Main_Menu_01/Main_Menu_01 Baking Set.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 63935a8245246624f9a9711776c74320' -> (Import Result ID: 'd0ec9573fc13877ca94a836f5bb3ee36') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=41cf7ff949fdb58a5355c26abc0db6d4 DependenciesID=fb85978796bca8e9f74a48ea84b5ff97 StaticDependenciesID=7707259cf75d587585a3a0dc4669efaf 
+Refreshing native plugins compatible for Editor in 5.49 ms, found 5 plugins.
+Asset Pipeline Refresh (id=bf54eb8301e5a754bb67e79df40f3548): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
 GPU Resident Drawer disposed.
 Input System module state changed to: ShutdownInProgress.
 Input Polling Thread exited.
@@ -521,17 +1686,17 @@ Shut down UDS service system complete
 AcceleratorClientConnectionCallback - disconnected - :0
 Cleanup mono
 CodeReloadManager destroyed
-abort_threads: Failed aborting id: 0000000000002728, mono_thread_manage will ignore it
+abort_threads: Failed aborting id: 0000000000007EF8, mono_thread_manage will ignore it
 
-abort_threads: Failed aborting id: 000000000000012C, mono_thread_manage will ignore it
+abort_threads: Failed aborting id: 00000000000029D0, mono_thread_manage will ignore it
 
-abort_threads: Failed aborting id: 0000000000002728, mono_thread_manage will ignore it
+abort_threads: Failed aborting id: 0000000000007EF8, mono_thread_manage will ignore it
 
-abort_threads: Failed aborting id: 000000000000012C, mono_thread_manage will ignore it
+abort_threads: Failed aborting id: 00000000000029D0, mono_thread_manage will ignore it
 
-debugger-agent: Unable to listen on 4428
+debugger-agent: Unable to listen on 4520
 VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
 Checking for leaked weakptr:
   Found no leaked weakptrs.
 [Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797186875585,"processId":16592,"allocatedMemory":23467538,"memoryLabels":[{"Default":226614},{"Permanent":15516},{"NewDelete":70617},{"Thread":4197984},{"Manager":2338781},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":860809},{"Material":132},{"GfxDevice":55968},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":84496},{"Input":45280},{"JobScheduler":256},{"TextLib":23254},{"Mono":310},{"MonoCode":64},{"ScriptingNativeRuntime":1467576},{"BaseObject":52784},{"Resource":1444},{"Renderer":2512},{"Transform":4685},{"File":189650},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":452987},{"StaticString":3808},{"Utility":2674970},{"Curl":48},{"PoolAlloc":2888},{"AI":80},{"TypeTree":14869},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7584},{"WebRequest":5748},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":5280},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":592},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":385},{"EditorUtility":706462},{"VersionControl":8},{"Undo":931},{"AssetDatabase":9491621},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36918},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":696},{"AssetReference":32},{"IPCStream":32}]}
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797478783664,"processId":14160,"allocatedMemory":24192061,"memoryLabels":[{"Default":255849},{"Permanent":15516},{"NewDelete":90137},{"Thread":4193344},{"Manager":2347805},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":860809},{"Material":132},{"GfxDevice":55968},{"GfxThread":48},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":108560},{"Input":45280},{"JobScheduler":256},{"TextLib":23254},{"Mono":310},{"MonoCode":20224},{"ScriptingNativeRuntime":1624480},{"BaseObject":108496},{"Resource":1444},{"Renderer":2512},{"Transform":4685},{"File":191929},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":744380},{"StaticString":3808},{"Utility":2674994},{"PoolAlloc":3128},{"AI":80},{"TypeTree":201446},{"ScriptManager":25312},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":3336},{"CloudService":7728},{"WebRequest":592},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":15840},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":128},{"EditorUtility":706957},{"VersionControl":8},{"Undo":931},{"AssetDatabase":9491621},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36965},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12805},{"AssetReference":32},{"IPCStream":32}]}

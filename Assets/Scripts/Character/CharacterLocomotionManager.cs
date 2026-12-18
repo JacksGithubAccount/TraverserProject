@@ -11,7 +11,7 @@ namespace TraverserProject
         [SerializeField] protected float gravityForce = -5.55f;
         [SerializeField] LayerMask groundLayer;
         [SerializeField] float groundCheckSphereRadius = 1;
-        [SerializeField] protected Vector3 yVelocity;
+        public Vector3 yVelocity;
         [SerializeField] protected float groundedYVelocity = -20;
         [SerializeField] protected float fallStartYVelocity = -5;
         protected bool fallingVelocityHasBeenSet = false;

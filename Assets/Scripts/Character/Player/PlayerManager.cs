@@ -587,8 +587,6 @@ namespace TraverserProject
             playerNetworkManager.characterName.Value = currentCharacterData.characterName;
             playerNetworkManager.isMale.Value = currentCharacterData.isMale;
             playerBodyManager.ToggleBodyType(currentCharacterData.isMale);
-            Vector3 myPosition = new Vector3(currentCharacterData.xPosition, currentCharacterData.yPosition, currentCharacterData.zPosition);
-            transform.position = myPosition;
             timePlayed = currentCharacterData.secondsPlayed;
 
             //Stats
@@ -949,6 +947,7 @@ namespace TraverserProject
                     playerEffectsManager.AddTimedEffect(timedEffectCopy);
                 }
             }
+            StartCoroutine(WaitForWorldToLoadThenPositionPlayer(currentCharacterData));
         }
 
         private void LoadOtherPlayerCharacterWhenJoiningServer()
@@ -997,7 +996,7 @@ namespace TraverserProject
             if (playerNetworkManager.isLockedOn.Value)
             {
                 playerNetworkManager.OnLockOnTargetIDChange(0, playerNetworkManager.currentTargetNetworkObjectID.Value);
-            }
+            }            
 
         }
 
@@ -1013,6 +1012,32 @@ namespace TraverserProject
                 switchRightWeapon = false;
                 playerEquipmentManager.SwitchRightWeapon();
             }
+        }
+
+        private IEnumerator WaitForWorldToLoadThenPositionPlayer(CharacterSaveData currentCharacterData)
+        {
+            //ignores gravity to halt falling through world
+            playerLocomotionManager.ignoreGravity = true;
+
+            //zeroes out any built up falling force before positioning player
+            playerLocomotionManager.yVelocity.y = 0;
+
+            //move to saved position(this will activate the scene "ontriggerenter" loading the world area as your character moves through it
+            Vector3 myPosition = new Vector3(currentCharacterData.xPosition, currentCharacterData.yPosition, currentCharacterData.zPosition);
+            transform.position = myPosition;
+
+            //wait for a frame after the player is moved into the trigger
+            yield return new WaitForEndOfFrame();
+            //wait for another frame so the scene "ontriggerenter" logic fires and we queue up scenes to load
+            yield return new WaitForEndOfFrame();
+
+            while (WorldSceneManager.Singleton.queuedScenesToLoad > 0)
+            {
+                yield return new WaitForEndOfFrame();
+            }
+
+            // reset ignore gravity
+            playerLocomotionManager.ignoreGravity = false;
         }
     }
 }

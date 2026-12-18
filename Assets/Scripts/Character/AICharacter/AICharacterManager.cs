@@ -98,6 +98,13 @@ namespace TraverserProject
             {
                 aiCharacterNetworkManager.OnIsPoisonedChanged(false, aiCharacterNetworkManager.isPoisoned.Value);
             }
+
+            //when intially spawning the character, ground and deactivate it unti lthe player passed through its beacon
+            if (IsOwner)
+            {
+                aiCharacterLocomotionManager.isGrounded = true;
+                DeactivateCharacter(PlayerUIManager.Singleton.localPlayer);
+            }
         }
 
         public override void OnNetworkDespawn()
